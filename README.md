@@ -347,9 +347,26 @@ print(me)
 <!-- FIXED: herokuapp.com domain is dead (Heroku killed free dynos in 2022). Now using the current live domain. -->
 <img src="https://streak-stats.demolab.com/?user=Sachinrameshvd&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=9B9B9B&currStreakLabel=E8E4D9" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sachinrameshvd&theme=react-dark&hide_border=true&bg_color=00000000&color=FFFFFF&line=E8E4D9&point=9B9B9B" width="95%"/>
+<!--
+  REMOVED (as of Aug 2026): github-readme-activity-graph.vercel.app AND
+  github-profile-trophy.vercel.app are both returning "402 Payment Required"
+  site-wide right now — the free public demo deployments have hit their
+  Vercel usage/billing cap. This isn't fixable from the README side; it will
+  come back on its own if the maintainers resolve billing, or you can
+  self-host a replacement. Original tags kept below, commented out, so you
+  can just uncomment them later once the services are back:
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sachinrameshvd&theme=onedark&no-frame=true&column=7&margin-w=8&margin-h=8" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sachinrameshvd&theme=react-dark&hide_border=true&bg_color=00000000&color=FFFFFF&line=E8E4D9&point=9B9B9B" width="95%"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Sachinrameshvd&theme=onedark&no-frame=true&column=7&margin-w=8&margin-h=8" />
+-->
+
+<br/>
+
+<!-- Eye-catching animated stand-in — built on capsule-render + readme-typing-svg, -->
+<!-- the same two services already working elsewhere in this README. -->
+<img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&weight=500&size=22&duration=2600&pause=900&color=E8E4D9,FFFFFF,9B9B9B&center=true&vCenter=true&width=700&height=55&lines=%F0%9F%94%A5+shipping+commits+since+day+one;%E2%98%95+fueled+by+coffee+%2B+curiosity;%E2%9C%94+83+contributions+and+counting" alt="Typing SVG" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:3d0c0c,100:0d0d0d&height=90&section=header&text=STILL%20SHIPPING&fontColor=FFFFFF&fontSize=26&animation=fadeIn&fontAlignY=65" width="95%"/>
 
 </div>
 
