@@ -7,7 +7,15 @@
   1. Repo name must EXACTLY match your GitHub username (e.g. "Sachinrameshvd")
      -> that's the only way GitHub renders this as your profile page.
   2. Replace every 🔧 REPLACE marker.
-  3. To get the animated SNAKE contribution graph working,
+  3. FIXED: the "LIVE STATS" section previously failed because the streak-stats
+     widget pointed at github-readme-streak-stats.herokuapp.com — Heroku shut
+     down its free tier in Nov 2022, so that domain is dead. It now points at
+     the maintainers' current domain: streak-stats.demolab.com
+  4. IMPORTANT: every stats widget below (github-readme-stats, streak-stats,
+     activity-graph, trophy) is keyed to the username "Sachinrameshvd" in the
+     URL. If that is not your real GitHub handle, replace ALL instances of it
+     below with your actual username, or the cards will keep failing/blank.
+  5. To get the animated SNAKE contribution graph working,
      see "SNAKE SETUP" near the bottom — one GitHub Actions file, copy-paste ready.
 
   🖌️ IMAGE ASSET SLOTS (send these and I'll wire them in):
@@ -332,11 +340,12 @@ print(me)
 
 ## LIVE STATS
 
-<!-- 🔧 REPLACE username in all URLs below -->
+<!-- 🔧 REPLACE username in all URLs below with your REAL GitHub handle -->
 <img src="https://github-readme-stats.vercel.app/api?username=Sachinrameshvd&show_icons=true&hide_border=true&bg_color=00000000&icon_color=FFFFFF&title_color=E8E4D9&text_color=c9c9c9" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachinrameshvd&layout=compact&hide_border=true&bg_color=00000000&title_color=E8E4D9&text_color=c9c9c9" height="165"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sachinrameshvd&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=9B9B9B&currStreakLabel=E8E4D9" />
+<!-- FIXED: herokuapp.com domain is dead (Heroku killed free dynos in 2022). Now using the current live domain. -->
+<img src="https://streak-stats.demolab.com/?user=Sachinrameshvd&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=9B9B9B&currStreakLabel=E8E4D9" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sachinrameshvd&theme=react-dark&hide_border=true&bg_color=00000000&color=FFFFFF&line=E8E4D9&point=9B9B9B" width="95%"/>
 
@@ -479,5 +488,14 @@ IMAGE ASSET SLOTS — once you send images, tell me which slot each one is for:
 [B] Section-frame accent icon beside headings (currently plain ▌ ▐ block brackets)
 [C] Optional silhouette/character art near the header
 [D] Torn-paper / scroll-edge dividers between sections (currently thin gradient lines)
+
+TROUBLESHOOTING "Failed to retrieve contributions" (github-readme-stats card):
+- Confirm the username in the URL is your exact, real GitHub handle (case matters).
+- Confirm your GitHub profile / contributions are public, not restricted.
+- The public github-readme-stats.vercel.app instance is shared by millions of
+  profiles and can get rate-limited; if it keeps failing after 10-15 min, the
+  most reliable fix is to deploy your own free instance (one click, via the
+  "Deploy on Vercel" button in the anuraghazra/github-readme-stats repo) and
+  swap that domain into the two github-readme-stats URLs above.
 ============================================================
 -->
