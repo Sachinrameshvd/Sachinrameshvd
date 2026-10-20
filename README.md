@@ -69,6 +69,19 @@
 
 <br/>
 
+<!-- ✦ INK & SEAL ADDITION: prologue frame for the code blocks -->
+<div align="center">
+
+<img src="https://img.shields.io/badge/-%E5%BA%8F-8B1A1A?style=for-the-badge&labelColor=8B1A1A&color=8B1A1A"/>
+
+<sub>▌ PROLOGUE ▐</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=8B1A1A&height=2&section=header" width="10%"/>
+
+</div>
+
+<br/>
+
 ```bash
 ┌─[sachin@production]─[~]
 └──╼ $ ./boot.sh --whoami
@@ -129,9 +142,15 @@ print(me)
 
 <div align="center">
 
+<!-- ✦ INK & SEAL ADDITION: chapter seal -->
+<img src="https://img.shields.io/badge/-%E4%B8%80-8B1A1A?style=for-the-badge&labelColor=8B1A1A&color=8B1A1A"/>
+
 #### ▌ CHAPTER ONE ▐
 
 ## TECH ARSENAL
+
+<!-- ✦ INK & SEAL ADDITION: seal-red rule -->
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=8B1A1A&height=2&section=header" width="10%"/>
 
 </div>
 
@@ -195,17 +214,26 @@ print(me)
 
 <div align="center">
 
+<!-- ✦ INK & SEAL ADDITION: chapter seal -->
+<img src="https://img.shields.io/badge/-%E4%BA%8C-8B1A1A?style=for-the-badge&labelColor=8B1A1A&color=8B1A1A"/>
+
 #### ▌ CHAPTER TWO ▐
 
 ## FEATURED BUILDS
 
 <sub>a pin-board of the projects that actually shipped</sub>
 
+<!-- ✦ INK & SEAL ADDITION: seal-red rule -->
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=8B1A1A&height=2&section=header" width="10%"/>
+
 </div>
 
 <br/>
 
 <!-- ══════════════ PANEL 01 ══════════════ -->
+<!-- ✦ INK & SEAL ADDITION: panel tag -->
+<div align="center"><img src="https://img.shields.io/badge/PANEL-01-8B1A1A?style=flat-square&labelColor=0d0d0d"/></div>
+
 <div align="center">
 
 <table width="92%" border="2" bordercolor="#FFFFFF" cellspacing="0" cellpadding="0">
@@ -247,6 +275,9 @@ print(me)
 <br/>
 
 <!-- ══════════════ PANEL 02 ══════════════ -->
+<!-- ✦ INK & SEAL ADDITION: panel tag -->
+<div align="center"><img src="https://img.shields.io/badge/PANEL-02-8B1A1A?style=flat-square&labelColor=0d0d0d"/></div>
+
 <div align="center">
 
 <table width="92%" border="2" bordercolor="#FFFFFF" cellspacing="0" cellpadding="0">
@@ -288,6 +319,9 @@ print(me)
 <br/>
 
 <!-- ══════════════ PANEL 03 ══════════════ -->
+<!-- ✦ INK & SEAL ADDITION: panel tag -->
+<div align="center"><img src="https://img.shields.io/badge/PANEL-03-8B1A1A?style=flat-square&labelColor=0d0d0d"/></div>
+
 <div align="center">
 
 <table width="92%" border="2" bordercolor="#FFFFFF" cellspacing="0" cellpadding="0">
@@ -336,9 +370,15 @@ print(me)
 
 <div align="center">
 
+<!-- ✦ INK & SEAL ADDITION: chapter seal -->
+<img src="https://img.shields.io/badge/-%E4%B8%89-8B1A1A?style=for-the-badge&labelColor=8B1A1A&color=8B1A1A"/>
+
 #### ▌ CHAPTER THREE ▐
 
 ## LIVE STATS
+
+<!-- ✦ INK & SEAL ADDITION: seal-red rule -->
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=8B1A1A&height=2&section=header" width="10%"/>
 
 <!-- 🔧 REPLACE username in all URLs below with your REAL GitHub handle -->
 <img src="https://github-readme-stats.vercel.app/api?username=Sachinrameshvd&show_icons=true&hide_border=true&bg_color=00000000&icon_color=FFFFFF&title_color=E8E4D9&text_color=c9c9c9" height="165"/>
@@ -382,9 +422,15 @@ print(me)
 
 <div align="center">
 
+<!-- ✦ INK & SEAL ADDITION: chapter seal -->
+<img src="https://img.shields.io/badge/-%E5%9B%9B-8B1A1A?style=for-the-badge&labelColor=8B1A1A&color=8B1A1A"/>
+
 #### ▌ CHAPTER FOUR ▐
 
 ### CURRENTLY DEBUGGING IN MY HEAD
+
+<!-- ✦ INK & SEAL ADDITION: seal-red rule -->
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=8B1A1A&height=2&section=header" width="10%"/>
 
 <img src="https://img.shields.io/badge/-🧩_LLM_Serving_%E2%80%94_Quantization_%2B_Dynamic_Batching-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF"/>
 
@@ -402,9 +448,15 @@ print(me)
 
 <div align="center">
 
+<!-- ✦ INK & SEAL ADDITION: chapter seal -->
+<img src="https://img.shields.io/badge/-%E4%BA%94-8B1A1A?style=for-the-badge&labelColor=8B1A1A&color=8B1A1A"/>
+
 #### ▌ CHAPTER FIVE ▐
 
 ### COMMUNITY & IMPACT
+
+<!-- ✦ INK & SEAL ADDITION: seal-red rule -->
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=8B1A1A&height=2&section=header" width="10%"/>
 
 <img src="https://img.shields.io/badge/-🎖️_Secretary%2C_CyberAnzen_Club-9B9B9B?style=for-the-badge&labelColor=9B9B9B&color=9B9B9B"/>
 <img src="https://img.shields.io/badge/-📘_Peer_Mentor_%E2%80%94_10%2B_Juniors_Shipped-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF"/>
@@ -432,9 +484,15 @@ print(me)
 
 <div align="center">
 
+<!-- ✦ INK & SEAL ADDITION: chapter seal -->
+<img src="https://img.shields.io/badge/-%E7%B5%82-8B1A1A?style=for-the-badge&labelColor=8B1A1A&color=8B1A1A"/>
+
 <sub>▌ FINAL CHAPTER ▐</sub>
 
 ## THE WAY FORWARD
+
+<!-- ✦ INK & SEAL ADDITION: seal-red rule -->
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=8B1A1A&height=2&section=header" width="10%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&weight=500&size=22&duration=3000&pause=1200&color=E8E4D9,FFFFFF,9B9B9B&center=true&vCenter=true&width=750&lines=%22Ship+the+version+that+fits+inside%22;%22someone's+actual+workflow.%22" alt="Typing SVG"/>
 
