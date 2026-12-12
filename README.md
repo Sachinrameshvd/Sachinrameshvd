@@ -2,17 +2,24 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&color=0:05070D,45:0B1A3A,75:1E3A8A,100:5B21B6&text=Sachin%20Kuppuswamy&fontColor=E6EDF7&fontSize=56&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Software%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Sachin Kuppuswamy — AI/ML Engineer | Software Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=blur&height=300&section=header&color=0:00D4FF,100:8B5CF6&text=Sachin%20Kuppuswamy&fontSize=62&fontColor=E6EDF7&stroke=00D4FF&strokeWidth=1&fontAlignY=44&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Developer&descSize=20&descAlignY=64&animation=fadeIn" width="100%" alt="Sachin Kuppuswamy — AI/ML Engineer · Software Developer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=640&height=40&lines=Multimodal+healthcare+AI+with+Vision+Transformers;Federated+learning+%2B+causal+inference;Multi-agent+LLM+systems;ONNX+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+GitHub+Actions" alt="Focus areas"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&duration=2600&pause=1000&color=00D4FF&center=true&vCenter=true&width=820&height=46&letterSpacing=1px&lines=%3E+Multimodal+healthcare+AI;%3E+Federated+learning+%C3%97+causal+AI;%3E+Multi-agent+LLM+systems;%3E+ONNX+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+CI%2FCD" alt="Multimodal healthcare AI · Federated learning × causal AI · Multi-agent LLM systems · ONNX, FastAPI, Docker, CI/CD"/>
 
-<br/>
+<br/><br/>
 
-<a href="https://portportfolio-five.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1020?style=for-the-badge&logo=vercel&logoColor=00D4FF" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/sachin-kuppuswamy-622aa0314/"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="mailto:sachinrameshvijayarani@gmail.com"><img src="https://img.shields.io/badge/Email-0B1020?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email"/></a>
-<a href="#-3d-contribution-skyline"><img src="https://img.shields.io/badge/3D_Skyline-0B1020?style=for-the-badge&logo=github&logoColor=A78BFA" alt="Jump to the 3D skyline"/></a>
-<img src="https://komarev.com/ghpvc/?username=Sachinrameshvd&style=for-the-badge&color=1E3A8A&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/badge/CGPA-8.9%2F10-00D4FF?style=for-the-badge&labelColor=0B1020" alt="CGPA 8.9/10"/>
+<img src="https://img.shields.io/badge/AI%2FML_Internships-3-2F7BFF?style=for-the-badge&labelColor=0B1020" alt="3 AI/ML internships"/>
+<img src="https://img.shields.io/badge/ViT_Inference-18.4_ms-8B5CF6?style=for-the-badge&labelColor=0B1020" alt="ViT inference 18.4 ms"/>
+<img src="https://img.shields.io/badge/Students_Reached-100%2B-A78BFA?style=for-the-badge&labelColor=0B1020" alt="100+ students reached"/>
+
+<br/><br/>
+
+<a href="https://portportfolio-five.vercel.app"><img src="https://img.shields.io/badge/%E2%86%97_Portfolio-00D4FF?style=for-the-badge&logo=vercel&logoColor=05070D" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/sachin-kuppuswamy-622aa0314/"><img src="https://img.shields.io/badge/in_LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:sachinrameshvijayarani@gmail.com"><img src="https://img.shields.io/badge/Email_Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="#-3d-contribution-skyline"><img src="https://img.shields.io/badge/3D_Skyline-1E3A8A?style=for-the-badge&logo=github&logoColor=white" alt="Jump to the 3D skyline"/></a>
+<img src="https://komarev.com/ghpvc/?username=Sachinrameshvd&style=for-the-badge&color=0B1020&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
@@ -240,6 +247,6 @@ I'm an **AI/ML engineer and software developer** who builds AI systems that hold
 
 <sub><code>&gt; building AI that ships · one commit, one tower at a time</code></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:05070D,45:0B1A3A,75:1E3A8A,100:5B21B6" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=blur&height=160&section=footer&color=0:8B5CF6,100:00D4FF&text=Thanks%20for%20visiting&fontSize=30&fontColor=C9D4E5&animation=fadeIn" width="100%" alt="Thanks for visiting"/>
 
 </div>
