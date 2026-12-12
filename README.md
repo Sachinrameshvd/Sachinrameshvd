@@ -46,103 +46,43 @@ FCFN:        produce freshness +4.5 days     # causal shelf placement
 I build AI systems that hold up outside the notebook, across **multimodal healthcare AI**, **privacy-preserving federated learning**, **causal inference** and **multi-agent LLM tooling**. I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deployable** with FastAPI, Docker and CI/CD.
 
 > [!IMPORTANT]
-> 🎯 **Open to AI/ML engineering, MLOps and applied research roles.** [Let's talk ↗](mailto:sachinrameshvijayarani@gmail.com)
+> **Open to AI/ML engineering, MLOps and applied research roles.** [Let's talk ↗](mailto:sachinrameshvijayarani@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:8B5CF6,100:05070D" width="100%" alt=""/>
 
 ## ◆ Experience
 
-<table>
-<tr>
-<td align="center" valign="top" width="33%">
+<div align="center">
 
-<sub><b>MAR – MAY 2026</b></sub>
-
-<h3>🧠<br/>AI Engineer Intern</h3>
-<sub>3rd Ain Smart Infotech · Chennai</sub>
-
-<h1>3</h1>
-<sub>inference latency bottlenecks traced and resolved</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:0E3A5C,100:00D4FF&text=AI%20Engineer%20Intern%20%20%C2%B7%20%203rd%20Ain%20Smart%20Infotech&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=MAR%202026%20%E2%80%93%20MAY%202026%20%20%C2%B7%20%20CHENNAI%2C%20INDIA&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="AI Engineer Intern  ·  3rd Ain Smart Infotech · MAR 2026 – MAY 2026  ·  CHENNAI, INDIA"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=00D4FF&background=0B1020&multiline=true&repeat=false&width=840&height=114&lines=%24+.%2Fexperience+--company+3rd-ain+--role+ai-engineer-intern;%3E+Built+model-training+pipelines+and+REST+APIs+with+null%2Ftype%2Frange+validation;%3E+Eliminated+malformed-data+pipeline+crashes+in+QA;%3E+Traced+and+resolved+3+inference+latency+bottlenecks;%3E+Contributed+to+code+reviews+in+Agile+sprints" width="100%" alt="AI Engineer Intern  ·  3rd Ain Smart Infotech: Built model-training pipelines and REST APIs with null/type/range validation; Eliminated malformed-data pipeline crashes in QA; Traced and resolved 3 inference latency bottlenecks; Contributed to code reviews in Agile sprints"/>
 
 <br/>
 
-<sub><code>pipelines · REST APIs · validation</code></sub>
-
-</td>
-<td align="center" valign="top" width="33%">
-
-<sub><b>MAY – JUN 2025</b></sub>
-
-<h3>⚙️<br/>ML &amp; Full-Stack Intern</h3>
-<sub>Amcodr IT Solutions · Ahmedabad</sub>
-
-<h1>−30%</h1>
-<sub>ML inference latency with pooled Redis caching</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:1E3A8A,100:2F7BFF&text=ML%20%26%20Full-Stack%20Intern%20%20%C2%B7%20%20Amcodr%20IT%20Solutions&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=MAY%202025%20%E2%80%93%20JUN%202025%20%20%C2%B7%20%20AHMEDABAD%2C%20INDIA&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="ML & Full-Stack Intern  ·  Amcodr IT Solutions · MAY 2025 – JUN 2025  ·  AHMEDABAD, INDIA"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=6EA8FF&background=0B1020&multiline=true&repeat=false&width=840&height=114&lines=%24+.%2Fexperience+--company+amcodr+--role+ml-fullstack-intern;%3E+Shipped+3+full-stack+Flask+web+apps+with+database+integration;%3E+Automated+pre-deployment+testing+with+GitHub+Actions+CI%2FCD;%3E+Containerized+ML+inference+services+with+Docker+and+FastAPI;%3E+Cut+inference+latency+by+~30%25+with+pooled+Redis+caching" width="100%" alt="ML & Full-Stack Intern  ·  Amcodr IT Solutions: Shipped 3 full-stack Flask web apps with database integration; Automated pre-deployment testing with GitHub Actions CI/CD; Containerized ML inference services with Docker and FastAPI; Cut inference latency by ~30% with pooled Redis caching"/>
 
 <br/>
 
-<sub><code>Docker · FastAPI · Flask · CI/CD</code></sub>
-
-</td>
-<td align="center" valign="top" width="33%">
-
-<sub><b>DEC 2024 – JAN 2025</b></sub>
-
-<h3>📊<br/>Software Engineering Intern</h3>
-<sub>Comet Granito · Morbi</sub>
-
-<h1>−60%</h1>
-<sub>manual reporting effort via automated Python ETL</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:3B1F7A,100:8B5CF6&text=Software%20Engineering%20Intern%20%20%C2%B7%20%20Comet%20Granito&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=DEC%202024%20%E2%80%93%20JAN%202025%20%20%C2%B7%20%20MORBI%2C%20INDIA&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="Software Engineering Intern  ·  Comet Granito · DEC 2024 – JAN 2025  ·  MORBI, INDIA"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=A78BFA&background=0B1020&multiline=true&repeat=false&width=840&height=114&lines=%24+.%2Fexperience+--company+comet-granito+--role+swe-intern;%3E+Trained+XGBoost+and+Random+Forest+ensembles+at+84%25+CV+accuracy;%3E+Automated+Python+ETL+scripts%2C+cutting+manual+reporting+by+~60%25;%3E+Set+up+Git+branching+workflows+for+a+6-person+team;%3E+Raised+unit-test+coverage+above+90%25%2C+reducing+sprint+regressions" width="100%" alt="Software Engineering Intern  ·  Comet Granito: Trained XGBoost and Random Forest ensembles at 84% CV accuracy; Automated Python ETL scripts, cutting manual reporting by ~60%; Set up Git branching workflows for a 6-person team; Raised unit-test coverage above 90%, reducing sprint regressions"/>
 
 <br/>
 
-<sub><code>XGBoost · 84% CV · 90%+ tests</code></sub>
-
-</td>
-</tr>
-</table>
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:00D4FF,100:05070D" width="100%" alt=""/>
 
 ## ◆ Community & Impact
 
-<table>
-<tr>
-<td align="center" valign="top" width="33%">
+<div align="center">
 
-<sub><b>LEADERSHIP</b></sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,50:1E3A8A,100:8B5CF6&text=100%2B%20students%20reached%20%20%C2%B7%20%2010%2B%20mentees%20%20%C2%B7%20%2012%20AI%20projects&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=LEADERSHIP%20%20%C2%B7%20%20MENTORSHIP%20%20%C2%B7%20%20CERTIFICATION&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="100+ students reached  ·  10+ mentees  ·  12 AI projects · LEADERSHIP  ·  MENTORSHIP  ·  CERTIFICATION"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=C9D4E5&background=0B1020&multiline=true&repeat=false&width=840&height=154&lines=%24+.%2Fimpact+--summary;%3E+LEADERSHIP+%3A%3A+Secretary%2C+CyberAnzen+Club;++%E2%94%94%E2%94%80+100%2B+students+reached+through+workshops%2C+hackathons+and+CTFs;%3E+MENTORSHIP+%3A%3A+Peer+Mentor;++%E2%94%94%E2%94%80+10%2B+juniors+guided+in+AI%2FML%2C+architecture+and+code+quality;%3E+CERTIFICATION+%3A%3A+CS50%27s+Introduction+to+AI+with+Python%2C+Harvard;++%E2%94%94%E2%94%80+12+hands-on+AI+projects+completed" width="100%" alt="Secretary, CyberAnzen Club: workshops, hackathons and CTFs for 100+ students. Peer Mentor: 10+ juniors guided. CS50's Introduction to AI with Python, Harvard: 12 projects."/>
 
-<h3>🔐<br/>Secretary</h3>
-<sub>CyberAnzen Club</sub>
+<sub><a href="https://certificates.cs50.io/b29250f8-dd2c-4a86-a207-9bc857c14971.pdf?size=letter">View CS50 certificate ↗</a></sub>
 
-<h1>100+</h1>
-<sub>students reached through workshops, hackathons and CTFs</sub>
-
-</td>
-<td align="center" valign="top" width="33%">
-
-<sub><b>MENTORSHIP</b></sub>
-
-<h3>🧭<br/>Peer Mentor</h3>
-<sub>AI/ML · architecture · code quality</sub>
-
-<h1>10+</h1>
-<sub>junior students mentored</sub>
-
-</td>
-<td align="center" valign="top" width="33%">
-
-<sub><b>CERTIFICATION</b></sub>
-
-<h3>🎓<br/><a href="https://certificates.cs50.io/b29250f8-dd2c-4a86-a207-9bc857c14971.pdf?size=letter">CS50 AI with Python</a></h3>
-<sub>Harvard University</sub>
-
-<h1>12</h1>
-<sub>hands-on AI projects completed</sub>
-
-</td>
-</tr>
-</table>
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:8B5CF6,100:05070D" width="100%" alt=""/>
 
@@ -197,16 +137,16 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 <table>
 <tr><td>
 
-### 👁️ [OphthaRWE (IRIS-RWE)](https://github.com/Sachinrameshvd/OphthaRWE-)
+### [OphthaRWE (IRIS-RWE)](https://github.com/Sachinrameshvd/OphthaRWE-)
 **Multimodal ophthalmic AI:** Vision Transformers on retinal images, fused with patient biomarkers for risk prediction and personalized clinical decisions.
 
 <img src="https://img.shields.io/badge/ViT_inference-18.4_ms-00D4FF?style=flat-square&labelColor=0B1020" alt="ViT inference 18.4 ms"/>
 <img src="https://img.shields.io/badge/latency-%E2%88%9285%25-00D4FF?style=flat-square&labelColor=0B1020" alt="Latency down 85%"/>
 <img src="https://img.shields.io/badge/explainability-SHAP-8B5CF6?style=flat-square&labelColor=0B1020" alt="SHAP explainability"/>
 
-- ⚡ Optimized ViT inference with **ONNX Runtime**, cutting latency **85% to 18.4 ms** for real-time retinal screening
-- 🔍 **SHAP** feature-importance heatmaps let clinicians verify each risk prediction
-- 🧱 FastAPI with Celery and Redis workers, plus a React/TypeScript clinical workstation
+- Optimized ViT inference with **ONNX Runtime**, cutting latency **85% to 18.4 ms** for real-time retinal screening
+- **SHAP** feature-importance heatmaps let clinicians verify each risk prediction
+- FastAPI with Celery and Redis workers, plus a React/TypeScript clinical workstation
 
 `PyTorch` `Transformers (ViT)` `ONNX Runtime` `SHAP` `FastAPI` `Celery` `Redis` `React` · [**Live showcase ↗**](https://showcase-pi-beryl.vercel.app)
 
@@ -216,16 +156,16 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 <table>
 <tr><td>
 
-### 🥬 [FedCausalFreshNet](https://github.com/Sachinrameshvd/FedCausalFreshNet)
+### [FedCausalFreshNet](https://github.com/Sachinrameshvd/FedCausalFreshNet)
 **Federated and causal smart-fridge AI:** computer vision, federated learning and causal inference to detect food spoilage and optimize storage, without raw images leaving the device.
 
 <img src="https://img.shields.io/badge/federated_nodes-5-00D4FF?style=flat-square&labelColor=0B1020" alt="5 federated nodes"/>
 <img src="https://img.shields.io/badge/freshness-%2B4.5_days-00D4FF?style=flat-square&labelColor=0B1020" alt="Freshness +4.5 days"/>
 <img src="https://img.shields.io/badge/raw_images_shared-0-8B5CF6?style=flat-square&labelColor=0B1020" alt="0 raw images shared"/>
 
-- 🔐 **Federated learning across 5 decentralized fridge nodes** (PyTorch and Flower), keeping camera data on-device
-- 🧪 **DoWhy causal inference** isolates humidity and airflow effects; placement advice **extended produce freshness by 4.5 days**
-- 👁️ YOLO produce detection with OpenCV, served through FastAPI and a React/TypeScript dashboard
+- **Federated learning across 5 decentralized fridge nodes** (PyTorch and Flower), keeping camera data on-device
+- **DoWhy causal inference** isolates humidity and airflow effects; placement advice **extended produce freshness by 4.5 days**
+- YOLO produce detection with OpenCV, served through FastAPI and a React/TypeScript dashboard
 
 `PyTorch` `Flower` `DoWhy` `YOLO` `OpenCV` `FastAPI` `SQLAlchemy` `React` · [**Live demo ↗**](https://fcfn-tctk.vercel.app)
 
@@ -235,16 +175,16 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 <table>
 <tr><td>
 
-### 🌬️ [AIR-AWARE](https://github.com/Sachinrameshvd/AIR-AWARE)
+### [AIR-AWARE](https://github.com/Sachinrameshvd/AIR-AWARE)
 **Neural environmental twin for Indian cities:** fuses NASA FIRMS satellite, OpenWeather, WAQI live-sensor and traffic data into city-level AQI forecasts, a 3D volumetric pollution map and pollution-aware routing.
 
 <img src="https://img.shields.io/badge/city_models-6_%2B_national-00D4FF?style=flat-square&labelColor=0B1020" alt="6 city models plus national"/>
 <img src="https://img.shields.io/badge/MAE-27.4%E2%80%9331.6_AQI-00D4FF?style=flat-square&labelColor=0B1020" alt="MAE 27.4 to 31.6 AQI"/>
 <img src="https://img.shields.io/badge/explainability-SHAP-8B5CF6?style=flat-square&labelColor=0B1020" alt="SHAP explainability"/>
 
-- 🧠 Per-city **XGBoost** engines for Delhi NCR, Mumbai, Bangalore, Chennai, Kolkata and Ahmedabad, plus a national model
-- 🗺️ **Lung Shield routing** via OpenRouteService steers commuters around pollution hotspots
-- 🩺 Health-impact simulator that exports a personal exposure report (PDF)
+- Per-city **XGBoost** engines for Delhi NCR, Mumbai, Bangalore, Chennai, Kolkata and Ahmedabad, plus a national model
+- **Lung Shield routing** via OpenRouteService steers commuters around pollution hotspots
+- Health-impact simulator that exports a personal exposure report (PDF)
 
 `Python` `XGBoost` `Scikit-learn` `SHAP` `Flask` `Leaflet` `NASA FIRMS` `OpenWeather` `WAQI`
 
@@ -254,16 +194,16 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 <table>
 <tr><td>
 
-### 🐙 [OctoFlow](https://github.com/Sachinrameshvd/octoflow)
+### [OctoFlow](https://github.com/Sachinrameshvd/octoflow)
 **Octopus-inspired multi-agent coding swarm:** a local-first assistant in which 8 specialized AI "arms" (planning, backend, frontend, testing, security and more) write and verify code in parallel.
 
 <img src="https://img.shields.io/badge/agent_arms-8-00D4FF?style=flat-square&labelColor=0B1020" alt="8 agent arms"/>
 <img src="https://img.shields.io/badge/token_cost-%E2%88%9215%E2%80%9325%25-00D4FF?style=flat-square&labelColor=0B1020" alt="Token cost down 15 to 25%"/>
 <img src="https://img.shields.io/badge/tokens_saved-41%2C265-8B5CF6?style=flat-square&labelColor=0B1020" alt="41,265 tokens saved"/>
 
-- 💸 Handles routine checks locally as "reflexes", cutting API token cost **15–25%** on multi-step app builds
-- 🔁 Multi-API-key failover, offline mode via **Ollama**, automatic secret redaction and one-command **Git undo**
-- 🧬 Interactive **3D neural connectome** visualizer, plus an MCP server for IDE integration
+- Handles routine checks locally as "reflexes", cutting API token cost **15–25%** on multi-step app builds
+- Multi-API-key failover, offline mode via **Ollama**, automatic secret redaction and one-command **Git undo**
+- Interactive **3D neural connectome** visualizer, plus an MCP server for IDE integration
 
 `Python` `TypeScript` `PyTorch` `ONNX Runtime` `FastAPI` `Ollama` `WebGL` `MCP` · [**3D connectome ↗**](https://octoflow-connectome.vercel.app)
 
