@@ -45,8 +45,8 @@ FCFN:        produce freshness +4.5 days     # causal shelf placement
 
 I build AI systems that hold up outside the notebook, across **multimodal healthcare AI**, **privacy-preserving federated learning**, **causal inference** and **multi-agent LLM tooling**. I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deployable** with FastAPI, Docker and CI/CD.
 
-> [!TIP]
-> **Open to AI/ML engineering, MLOps and applied research roles.** [Let's talk ↗](mailto:sachinrameshvijayarani@gmail.com)
+> [!IMPORTANT]
+> 🎯 **Open to AI/ML engineering, MLOps and applied research roles.** [Let's talk ↗](mailto:sachinrameshvijayarani@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:8B5CF6,100:05070D" width="100%" alt=""/>
 
@@ -54,38 +54,49 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 
 <table>
 <tr>
-<td width="150" align="center" valign="top"><img src="https://img.shields.io/badge/2026-MAR%E2%86%92MAY-00D4FF?style=for-the-badge&labelColor=0B1020" alt="Mar–May 2026"/></td>
-<td valign="top">
+<td align="center" valign="top" width="33%">
 
-**🧠 Artificial Intelligence Engineer Intern** · 3rd Ain Smart Infotech <sub>· Chennai</sub><br/>
-<sub>Built model-training pipelines and REST APIs with null/type/range validation, and traced inference code to fix latency bottlenecks in an Agile team.</sub><br/>
-<img src="https://img.shields.io/badge/malformed--data_crashes_in_QA-eliminated-00D4FF?style=flat-square&labelColor=0B1020" alt="malformed-data crashes in QA: eliminated"/>
-<img src="https://img.shields.io/badge/latency_bottlenecks_fixed-3-2F7BFF?style=flat-square&labelColor=0B1020" alt="latency bottlenecks fixed: 3"/>
-<img src="https://img.shields.io/badge/code_reviews-Agile_sprints-8B5CF6?style=flat-square&labelColor=0B1020" alt="code reviews: Agile sprints"/>
+<sub><b>MAR – MAY 2026</b></sub>
 
-</td>
-</tr>
-<tr>
-<td align="center" valign="top"><img src="https://img.shields.io/badge/2025-MAY%E2%86%92JUN-2F7BFF?style=for-the-badge&labelColor=0B1020" alt="May–Jun 2025"/></td>
-<td valign="top">
+<h3>🧠<br/>AI Engineer Intern</h3>
+<sub>3rd Ain Smart Infotech · Chennai</sub>
 
-**⚙️ ML & Full-Stack Intern** · Amcodr IT Solutions <sub>· Ahmedabad</sub><br/>
-<sub>Shipped Flask web apps with database integration and GitHub Actions CI/CD; containerized ML inference with Docker and FastAPI behind a pooled Redis cache.</sub><br/>
-<img src="https://img.shields.io/badge/full--stack_apps-3-00D4FF?style=flat-square&labelColor=0B1020" alt="full-stack apps: 3"/>
-<img src="https://img.shields.io/badge/inference_latency-%E2%88%9230%25-2F7BFF?style=flat-square&labelColor=0B1020" alt="inference latency: −30%"/>
-<img src="https://img.shields.io/badge/CI%2FCD-GitHub_Actions-8B5CF6?style=flat-square&labelColor=0B1020" alt="CI/CD: GitHub Actions"/>
+<h1>3</h1>
+<sub>inference latency bottlenecks traced and resolved</sub>
+
+<br/>
+
+<sub><code>pipelines · REST APIs · validation</code></sub>
 
 </td>
-</tr>
-<tr>
-<td align="center" valign="top"><img src="https://img.shields.io/badge/2024%E2%80%9325-DEC%E2%86%92JAN-8B5CF6?style=for-the-badge&labelColor=0B1020" alt="Dec 2024 – Jan 2025"/></td>
-<td valign="top">
+<td align="center" valign="top" width="33%">
 
-**📊 Software Engineering Intern** · Comet Granito <sub>· Morbi</sub><br/>
-<sub>Trained XGBoost and Random Forest ensembles, automated Python ETL reporting, and set up Git branching and unit testing for a 6-person team.</sub><br/>
-<img src="https://img.shields.io/badge/CV_accuracy-84%25-00D4FF?style=flat-square&labelColor=0B1020" alt="CV accuracy: 84%"/>
-<img src="https://img.shields.io/badge/manual_reporting-%E2%88%9260%25-2F7BFF?style=flat-square&labelColor=0B1020" alt="manual reporting: −60%"/>
-<img src="https://img.shields.io/badge/test_coverage-90%25%2B-8B5CF6?style=flat-square&labelColor=0B1020" alt="test coverage: 90%+"/>
+<sub><b>MAY – JUN 2025</b></sub>
+
+<h3>⚙️<br/>ML &amp; Full-Stack Intern</h3>
+<sub>Amcodr IT Solutions · Ahmedabad</sub>
+
+<h1>−30%</h1>
+<sub>ML inference latency with pooled Redis caching</sub>
+
+<br/>
+
+<sub><code>Docker · FastAPI · Flask · CI/CD</code></sub>
+
+</td>
+<td align="center" valign="top" width="33%">
+
+<sub><b>DEC 2024 – JAN 2025</b></sub>
+
+<h3>📊<br/>Software Engineering Intern</h3>
+<sub>Comet Granito · Morbi</sub>
+
+<h1>−60%</h1>
+<sub>manual reporting effort via automated Python ETL</sub>
+
+<br/>
+
+<sub><code>XGBoost · 84% CV · 90%+ tests</code></sub>
 
 </td>
 </tr>
@@ -99,23 +110,35 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 <tr>
 <td align="center" valign="top" width="33%">
 
+<sub><b>LEADERSHIP</b></sub>
+
+<h3>🔐<br/>Secretary</h3>
+<sub>CyberAnzen Club</sub>
+
 <h1>100+</h1>
-<b>🔐 Secretary, CyberAnzen Club</b><br/>
-<sub>students reached through technical workshops, hackathons and CTF competitions</sub>
+<sub>students reached through workshops, hackathons and CTFs</sub>
 
 </td>
 <td align="center" valign="top" width="33%">
+
+<sub><b>MENTORSHIP</b></sub>
+
+<h3>🧭<br/>Peer Mentor</h3>
+<sub>AI/ML · architecture · code quality</sub>
 
 <h1>10+</h1>
-<b>🧭 Peer Mentor</b><br/>
-<sub>juniors mentored in AI/ML engineering, project architecture and code quality</sub>
+<sub>junior students mentored</sub>
 
 </td>
 <td align="center" valign="top" width="33%">
 
+<sub><b>CERTIFICATION</b></sub>
+
+<h3>🎓<br/><a href="https://certificates.cs50.io/b29250f8-dd2c-4a86-a207-9bc857c14971.pdf?size=letter">CS50 AI with Python</a></h3>
+<sub>Harvard University</sub>
+
 <h1>12</h1>
-<b>🎓 <a href="https://certificates.cs50.io/b29250f8-dd2c-4a86-a207-9bc857c14971.pdf?size=letter">CS50 AI with Python</a></b><br/>
-<sub>hands-on AI projects completed, Harvard University</sub>
+<sub>hands-on AI projects completed</sub>
 
 </td>
 </tr>
