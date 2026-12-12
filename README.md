@@ -1,15 +1,12 @@
-<!--
-  Profile README — Sachin Kuppuswamy (@Sachinrameshvd)
-  Theme: midnight #05070D · electric blue #00D4FF · purple #8B5CF6
-  Data-driven images (3D skyline, STL models, stats cards) are rebuilt daily by
-  .github/workflows/profile.yml — see SETUP.md.
--->
+<!-- Sachin Kuppuswamy · @Sachinrameshvd — single-file profile README (no local assets needed) -->
 
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Sachin Kuppuswamy — AI/ML Engineer | Software Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&color=0:05070D,45:0B1A3A,75:1E3A8A,100:5B21B6&text=Sachin%20Kuppuswamy&fontColor=E6EDF7&fontSize=56&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Software%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Sachin Kuppuswamy — AI/ML Engineer | Software Developer"/>
 
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=640&height=40&lines=Multimodal+healthcare+AI+with+Vision+Transformers;Federated+learning+%2B+causal+inference;Multi-agent+LLM+systems;ONNX+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+GitHub+Actions" alt="Focus areas"/>
+
+<br/>
 
 <a href="https://portportfolio-five.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1020?style=for-the-badge&logo=vercel&logoColor=00D4FF" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/sachin-kuppuswamy-622aa0314/"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge" alt="LinkedIn"/></a>
@@ -19,17 +16,27 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:00D4FF,100:05070D" width="100%" alt=""/>
 
 ## ◆ About Me
 
-<div align="center">
-<img src="./assets/terminal.svg" width="100%" alt="Terminal intro: Sachin Kuppuswamy, AI/ML Engineer. B.Tech CSE at SRM IST, CGPA 8.9/10. Focus: multimodal AI, federated learning, causal inference."/>
-</div>
+```yaml
+# sachin@ml:~$ cat profile.yml
+name:        Sachin Kuppuswamy
+role:        AI/ML Engineer & Software Developer
+education:   B.Tech CSE @ SRM Institute of Science and Technology · CGPA 8.9/10 · 2023–2027
+focus:       [multimodal AI, federated learning, causal inference, multi-agent LLMs]
+ships_with:  [PyTorch, ONNX Runtime, FastAPI, Docker, GitHub Actions]
+exploring:   [LLM serving, production RAG, distributed training]
+status:      open to AI/ML engineering, MLOps & applied research roles
 
-<br/>
+# sachin@ml:~$ ./benchmark --latest
+OphthaRWE:   ViT retinal inference 18.4 ms   # −85% latency with ONNX Runtime
+OctoFlow:    API token cost −15–25%          # 41,265 tokens saved
+FCFN:        produce freshness +4.5 days     # causal shelf placement
+```
 
-I'm an **AI/ML engineer and software developer** studying for a **B.Tech in Computer Science & Engineering at SRM Institute of Science and Technology** (CGPA **8.9/10**, 2023 – 2027). I build AI systems that hold up outside the notebook: **multimodal healthcare AI**, **privacy-preserving federated learning**, **causal inference** and **multi-agent LLM tooling**. I make models fast with **ONNX Runtime**, explainable with **SHAP**, and deployable with **FastAPI, Docker and CI/CD**.
+I'm an **AI/ML engineer and software developer** who builds AI systems that hold up outside the notebook: **multimodal healthcare AI**, **privacy-preserving federated learning**, **causal inference** and **multi-agent LLM tooling**. I make models fast with **ONNX Runtime**, explainable with **SHAP**, and deployable with **FastAPI, Docker and CI/CD**.
 
 <table>
 <tr>
@@ -55,7 +62,7 @@ I'm an **AI/ML engineer and software developer** studying for a **B.Tech in Comp
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:8B5CF6,100:05070D" width="100%" alt=""/>
 
 ## ◆ Technical Skills
 
@@ -101,7 +108,7 @@ I'm an **AI/ML engineer and software developer** studying for a **B.Tech in Comp
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:00D4FF,100:05070D" width="100%" alt=""/>
 
 ## ◆ Featured Projects
 
@@ -181,59 +188,40 @@ I'm an **AI/ML engineer and software developer** studying for a **B.Tech in Comp
 </td></tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:8B5CF6,100:05070D" width="100%" alt=""/>
 
 ## ◆ 3D Contribution Skyline
 
 <div align="center">
 
-<sub>Every building is one day of my real GitHub contributions. A GitHub Action rebuilds the city every night.</sub>
+<sub>Every tower is one day of my real GitHub contributions, rendered live from my profile each time this page loads.</sub>
 
 <br/><br/>
 
-<a href="./skyline/skyline-latest.stl">
-  <img src="./profile-3d-contrib/profile-midnight.svg" width="100%" alt="3D city of my GitHub contributions over the last year"/>
+<a href="https://ssr-contributions-svg.vercel.app/">
+  <img src="https://ssr-contributions-svg.vercel.app/_/Sachinrameshvd?chart=3dbar&format=svg&weeks=52&gap=0.6&scale=2&light=12&gradient=true&animation=wave&dark=true&colors=121A2E,1E3A8A,2F7BFF,00D4FF,A78BFA" width="100%" alt="3D skyline of my GitHub contributions over the last 52 weeks"/>
 </a>
 
 <br/>
 
-<a href="./skyline/skyline-latest.stl"><img src="https://img.shields.io/badge/Rotate_in_3D-This_year-1E3A8A?style=for-the-badge&logo=github&logoColor=00D4FF&labelColor=0B1020" alt="Open this year's interactive 3D skyline"/></a>
-<a href="./skyline/skyline-full.stl"><img src="https://img.shields.io/badge/Rotate_in_3D-All_years-5B21B6?style=for-the-badge&logo=github&logoColor=A78BFA&labelColor=0B1020" alt="Open the all-years interactive 3D skyline"/></a>
+<a href="https://github.com/Sachinrameshvd"><img src="https://ghchart.rshah.org/2F7BFF/Sachinrameshvd" width="100%" alt="GitHub contribution calendar"/></a>
 
 </div>
 
-<details>
-<summary><b>How this skyline is built</b></summary>
-<br/>
-
-| Layer | Tool | Output |
-|---|---|---|
-| Animated 3D city (shown above) | [`yoshi389111/github-profile-3d-contrib`](https://github.com/yoshi389111/github-profile-3d-contrib) | `profile-3d-contrib/profile-midnight.svg` |
-| Interactive 3D model | [`github/gh-skyline`](https://github.com/github/gh-skyline), GitHub's official Skyline CLI | `skyline/skyline-latest.stl`, `skyline/skyline-full.stl` |
-| Automation | [`.github/workflows/profile.yml`](./.github/workflows/profile.yml) | Daily rebuild at 03:07 IST, plus manual runs |
-
-Both tools read contribution data directly from the GitHub GraphQL API. The midnight palette lives in [`.github/skyline-theme.json`](./.github/skyline-theme.json). GitHub opens `.stl` files in an interactive viewer where you can rotate and zoom, and the same files can be 3D-printed.
-
-</details>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:00D4FF,100:05070D" width="100%" alt=""/>
 
 ## ◆ GitHub Analytics
 
 <div align="center">
 
-<img src="./generated/stats.svg" width="49%" alt="GitHub stats"/>
-<img src="./generated/languages.svg" width="49%" alt="Most-used languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Sachinrameshvd&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=12&bg_color=0B1020&title_color=00D4FF&icon_color=A78BFA&text_color=C9D4E5&ring_color=00D4FF" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachinrameshvd&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=0B1020&title_color=00D4FF&text_color=C9D4E5" height="165" alt="Most used languages"/>
 
-<img src="./generated/streak.svg" width="99%" alt="Contribution streak"/>
-
-<img src="./generated/activity.svg" width="99%" alt="Contribution activity over the last 31 days"/>
-
-<sub>Generated in this repo every night from the GitHub GraphQL API by <a href="./.github/scripts/profile_stats.py"><code>profile_stats.py</code></a>, with no third-party stats service.</sub>
+<img src="https://streak-stats.demolab.com?user=Sachinrameshvd&hide_border=true&border_radius=12&background=0B1020&stroke=1E2A44&ring=8B5CF6&fire=00D4FF&currStreakNum=E6EDF7&sideNums=E6EDF7&currStreakLabel=00D4FF&sideLabels=8B9BB4&dates=5E6E8A" width="100%" alt="Contribution streak"/>
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:8B5CF6,100:05070D" width="100%" alt=""/>
 
 ## ◆ Connect With Me
 
@@ -250,7 +238,8 @@ Both tools read contribution data directly from the GitHub GraphQL API. The midn
 
 <br/>
 
-<sub><code>&gt; building AI that ships · one commit, one building at a time</code></sub>
+<sub><code>&gt; building AI that ships · one commit, one tower at a time</code></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:05070D,45:0B1A3A,75:1E3A8A,100:5B21B6" width="100%" alt=""/>
 
 </div>
-
