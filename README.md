@@ -134,81 +134,48 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 
 ## ◆ Featured Projects
 
-<table>
-<tr><td>
+<div align="center">
 
-### [OphthaRWE (IRIS-RWE)](https://github.com/Sachinrameshvd/OphthaRWE-)
-**Multimodal ophthalmic AI:** Vision Transformers on retinal images, fused with patient biomarkers for risk prediction and personalized clinical decisions.
+<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:0E3A5C,100:00D4FF&text=OphthaRWE%20%20%C2%B7%20%20Multimodal%20Ophthalmic%20AI&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=VISION%20TRANSFORMERS%20%2B%20PATIENT%20BIOMARKERS%20%20%C2%B7%20%20CLINICAL%20RISK%20PREDICTION&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="OphthaRWE  ·  Multimodal Ophthalmic AI · VISION TRANSFORMERS + PATIENT BIOMARKERS  ·  CLINICAL RISK PREDICTION"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=00D4FF&background=0B1020&multiline=true&repeat=false&width=840&height=114&lines=%24+.%2Frun+ophtharwe+--benchmark;%3E+ViT+retinal+inference+in+18.4+ms+with+ONNX+Runtime+%2885%25+lower+latency%29;%3E+Fuses+retinal+scans+with+patient+biomarkers+for+ophthalmic+risk+prediction;%3E+SHAP+heatmaps+let+clinicians+verify+every+prediction;%3E+FastAPI+%2B+Celery+%2B+Redis+backend+with+a+React%2FTypeScript+workstation" width="100%" alt="OphthaRWE  ·  Multimodal Ophthalmic AI: ViT retinal inference in 18.4 ms with ONNX Runtime (85% lower latency); Fuses retinal scans with patient biomarkers for ophthalmic risk prediction; SHAP heatmaps let clinicians verify every prediction; FastAPI + Celery + Redis backend with a React/TypeScript workstation"/>
 
-<img src="https://img.shields.io/badge/ViT_inference-18.4_ms-00D4FF?style=flat-square&labelColor=0B1020" alt="ViT inference 18.4 ms"/>
-<img src="https://img.shields.io/badge/latency-%E2%88%9285%25-00D4FF?style=flat-square&labelColor=0B1020" alt="Latency down 85%"/>
-<img src="https://img.shields.io/badge/explainability-SHAP-8B5CF6?style=flat-square&labelColor=0B1020" alt="SHAP explainability"/>
+<img src="https://skillicons.dev/icons?i=pytorch,fastapi,redis,react,ts&theme=dark" height="36" alt="Tech stack"/>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/Sachinrameshvd/OphthaRWE-"><img src="https://img.shields.io/badge/View_Repo-0B1020?style=for-the-badge&logo=github&logoColor=00D4FF" alt="View Repo"/></a>
+<a href="https://showcase-pi-beryl.vercel.app"><img src="https://img.shields.io/badge/Live_Showcase-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Showcase"/></a>
 
-- Optimized ViT inference with **ONNX Runtime**, cutting latency **85% to 18.4 ms** for real-time retinal screening
-- **SHAP** feature-importance heatmaps let clinicians verify each risk prediction
-- FastAPI with Celery and Redis workers, plus a React/TypeScript clinical workstation
+<br/><br/>
 
-`PyTorch` `Transformers (ViT)` `ONNX Runtime` `SHAP` `FastAPI` `Celery` `Redis` `React` · [**Live showcase ↗**](https://showcase-pi-beryl.vercel.app)
+<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:1E3A8A,100:2F7BFF&text=FedCausalFreshNet%20%20%C2%B7%20%20Federated%20Causal%20AI&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=PRIVACY-PRESERVING%20FOOD-SPOILAGE%20DETECTION%20FOR%20SMART%20FRIDGES&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="FedCausalFreshNet  ·  Federated Causal AI · PRIVACY-PRESERVING FOOD-SPOILAGE DETECTION FOR SMART FRIDGES"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=6EA8FF&background=0B1020&multiline=true&repeat=false&width=840&height=134&lines=%24+.%2Frun+fcfn+--federated+--nodes+5;%3E+Federated+learning+across+5+fridge+nodes+with+PyTorch+and+Flower;%3E+Raw+camera+images+never+leave+the+device;%3E+DoWhy+causal+inference+isolates+humidity+and+airflow+effects;%3E+Optimal+shelf+placement+extends+produce+freshness+by+4.5+days;%3E+YOLO+produce+detection+with+OpenCV%2C+served+through+FastAPI" width="100%" alt="FedCausalFreshNet  ·  Federated Causal AI: Federated learning across 5 fridge nodes with PyTorch and Flower; Raw camera images never leave the device; DoWhy causal inference isolates humidity and airflow effects; Optimal shelf placement extends produce freshness by 4.5 days; YOLO produce detection with OpenCV, served through FastAPI"/>
 
-</td></tr>
-</table>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,fastapi,react,ts&theme=dark" height="36" alt="Tech stack"/>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/Sachinrameshvd/FedCausalFreshNet"><img src="https://img.shields.io/badge/View_Repo-0B1020?style=for-the-badge&logo=github&logoColor=00D4FF" alt="View Repo"/></a>
+<a href="https://fcfn-tctk.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-2F7BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
 
-<table>
-<tr><td>
+<br/><br/>
 
-### [FedCausalFreshNet](https://github.com/Sachinrameshvd/FedCausalFreshNet)
-**Federated and causal smart-fridge AI:** computer vision, federated learning and causal inference to detect food spoilage and optimize storage, without raw images leaving the device.
+<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:3B1F7A,100:8B5CF6&text=AIR-AWARE%20%20%C2%B7%20%20Neural%20Environmental%20Twin&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=CITY-LEVEL%20AIR-QUALITY%20FORECASTING%20AND%20CLEAN%20ROUTING%20FOR%20INDIA&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="AIR-AWARE  ·  Neural Environmental Twin · CITY-LEVEL AIR-QUALITY FORECASTING AND CLEAN ROUTING FOR INDIA"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=A78BFA&background=0B1020&multiline=true&repeat=false&width=840&height=134&lines=%24+.%2Frun+air-aware+--cities+all;%3E+Fuses+NASA+FIRMS+satellite%2C+OpenWeather%2C+WAQI+sensor+and+traffic+data;%3E+Per-city+XGBoost+engines+for+6+metros+plus+a+national+model+%28MAE+27.4-31.6%29;%3E+Lung+Shield+routing+steers+commuters+around+pollution+hotspots;%3E+SHAP-explained+forecasts+on+a+3D+volumetric+pollution+map;%3E+Health-impact+simulator+exports+a+personal+exposure+report+%28PDF%29" width="100%" alt="AIR-AWARE  ·  Neural Environmental Twin: Fuses NASA FIRMS satellite, OpenWeather, WAQI sensor and traffic data; Per-city XGBoost engines for 6 metros plus a national model (MAE 27.4-31.6); Lung Shield routing steers commuters around pollution hotspots; SHAP-explained forecasts on a 3D volumetric pollution map; Health-impact simulator exports a personal exposure report (PDF)"/>
 
-<img src="https://img.shields.io/badge/federated_nodes-5-00D4FF?style=flat-square&labelColor=0B1020" alt="5 federated nodes"/>
-<img src="https://img.shields.io/badge/freshness-%2B4.5_days-00D4FF?style=flat-square&labelColor=0B1020" alt="Freshness +4.5 days"/>
-<img src="https://img.shields.io/badge/raw_images_shared-0-8B5CF6?style=flat-square&labelColor=0B1020" alt="0 raw images shared"/>
+<img src="https://skillicons.dev/icons?i=py,sklearn,flask&theme=dark" height="36" alt="Tech stack"/>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/Sachinrameshvd/AIR-AWARE"><img src="https://img.shields.io/badge/View_Repo-0B1020?style=for-the-badge&logo=github&logoColor=00D4FF" alt="View Repo"/></a>
 
-- **Federated learning across 5 decentralized fridge nodes** (PyTorch and Flower), keeping camera data on-device
-- **DoWhy causal inference** isolates humidity and airflow effects; placement advice **extended produce freshness by 4.5 days**
-- YOLO produce detection with OpenCV, served through FastAPI and a React/TypeScript dashboard
+<br/><br/>
 
-`PyTorch` `Flower` `DoWhy` `YOLO` `OpenCV` `FastAPI` `SQLAlchemy` `React` · [**Live demo ↗**](https://fcfn-tctk.vercel.app)
+<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,55:1E3A8A,100:8B5CF6&text=OctoFlow%20%20%C2%B7%20%20Multi-Agent%20Coding%20Swarm&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=8%20PARALLEL%20AI%20ARMS%20THAT%20WRITE%2C%20TEST%20AND%20VERIFY%20CODE&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="OctoFlow  ·  Multi-Agent Coding Swarm · 8 PARALLEL AI ARMS THAT WRITE, TEST AND VERIFY CODE"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=C9D4E5&background=0B1020&multiline=true&repeat=false&width=840&height=134&lines=%24+octoflow+run+--arms+8;%3E+8+specialized+AI+arms+plan%2C+build%2C+test+and+secure+code+in+parallel;%3E+Local+reflexes+cut+API+token+cost+by+15-25%25+%2841%2C265+tokens+saved%29;%3E+Multi-API-key+failover+and+offline+mode+via+Ollama;%3E+Automatic+secret+redaction+and+one-command+Git+undo;%3E+Interactive+3D+neural+connectome+plus+an+MCP+server+for+IDEs" width="100%" alt="OctoFlow  ·  Multi-Agent Coding Swarm: 8 specialized AI arms plan, build, test and secure code in parallel; Local reflexes cut API token cost by 15-25% (41,265 tokens saved); Multi-API-key failover and offline mode via Ollama; Automatic secret redaction and one-command Git undo; Interactive 3D neural connectome plus an MCP server for IDEs"/>
 
-</td></tr>
-</table>
+<img src="https://skillicons.dev/icons?i=py,ts,pytorch,fastapi&theme=dark" height="36" alt="Tech stack"/>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/Sachinrameshvd/octoflow"><img src="https://img.shields.io/badge/View_Repo-0B1020?style=for-the-badge&logo=github&logoColor=00D4FF" alt="View Repo"/></a>
+<a href="https://octoflow-connectome.vercel.app"><img src="https://img.shields.io/badge/3D_Connectome-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="3D Connectome"/></a>
 
-<table>
-<tr><td>
+<br/><br/>
 
-### [AIR-AWARE](https://github.com/Sachinrameshvd/AIR-AWARE)
-**Neural environmental twin for Indian cities:** fuses NASA FIRMS satellite, OpenWeather, WAQI live-sensor and traffic data into city-level AQI forecasts, a 3D volumetric pollution map and pollution-aware routing.
-
-<img src="https://img.shields.io/badge/city_models-6_%2B_national-00D4FF?style=flat-square&labelColor=0B1020" alt="6 city models plus national"/>
-<img src="https://img.shields.io/badge/MAE-27.4%E2%80%9331.6_AQI-00D4FF?style=flat-square&labelColor=0B1020" alt="MAE 27.4 to 31.6 AQI"/>
-<img src="https://img.shields.io/badge/explainability-SHAP-8B5CF6?style=flat-square&labelColor=0B1020" alt="SHAP explainability"/>
-
-- Per-city **XGBoost** engines for Delhi NCR, Mumbai, Bangalore, Chennai, Kolkata and Ahmedabad, plus a national model
-- **Lung Shield routing** via OpenRouteService steers commuters around pollution hotspots
-- Health-impact simulator that exports a personal exposure report (PDF)
-
-`Python` `XGBoost` `Scikit-learn` `SHAP` `Flask` `Leaflet` `NASA FIRMS` `OpenWeather` `WAQI`
-
-</td></tr>
-</table>
-
-<table>
-<tr><td>
-
-### [OctoFlow](https://github.com/Sachinrameshvd/octoflow)
-**Octopus-inspired multi-agent coding swarm:** a local-first assistant in which 8 specialized AI "arms" (planning, backend, frontend, testing, security and more) write and verify code in parallel.
-
-<img src="https://img.shields.io/badge/agent_arms-8-00D4FF?style=flat-square&labelColor=0B1020" alt="8 agent arms"/>
-<img src="https://img.shields.io/badge/token_cost-%E2%88%9215%E2%80%9325%25-00D4FF?style=flat-square&labelColor=0B1020" alt="Token cost down 15 to 25%"/>
-<img src="https://img.shields.io/badge/tokens_saved-41%2C265-8B5CF6?style=flat-square&labelColor=0B1020" alt="41,265 tokens saved"/>
-
-- Handles routine checks locally as "reflexes", cutting API token cost **15–25%** on multi-step app builds
-- Multi-API-key failover, offline mode via **Ollama**, automatic secret redaction and one-command **Git undo**
-- Interactive **3D neural connectome** visualizer, plus an MCP server for IDE integration
-
-`Python` `TypeScript` `PyTorch` `ONNX Runtime` `FastAPI` `Ollama` `WebGL` `MCP` · [**3D connectome ↗**](https://octoflow-connectome.vercel.app)
-
-</td></tr>
-</table>
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:8B5CF6,100:05070D" width="100%" alt=""/>
 
