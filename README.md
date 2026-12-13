@@ -23,32 +23,22 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:00D4FF,100:05070D" width="100%" alt=""/>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
 
 ## ◆ About Me
 
-```yaml
-# sachin@ml:~$ cat profile.yml
-name:        Sachin Kuppuswamy
-role:        AI/ML Engineer & Software Developer
-education:   B.Tech CSE @ SRM Institute of Science and Technology · CGPA 8.9/10 · 2023–2027
-focus:       [multimodal AI, federated learning, causal inference, multi-agent LLMs]
-ships_with:  [PyTorch, ONNX Runtime, FastAPI, Docker, GitHub Actions]
-exploring:   [LLM serving, production RAG, distributed training]
-status:      open to AI/ML engineering, MLOps & applied research roles
+<div align="center">
 
-# sachin@ml:~$ ./benchmark --latest
-OphthaRWE:   ViT retinal inference 18.4 ms   # −85% latency with ONNX Runtime
-OctoFlow:    API token cost −15–25%          # 41,265 tokens saved
-FCFN:        produce freshness +4.5 days     # causal shelf placement
-```
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1300&pause=200&color=00D4FF&background=0B1020&multiline=true&repeat=false&width=840&height=194&lines=%24+whoami;Sachin+Kuppuswamy+%3A%3A+AI%2FML+Engineer+and+Software+Developer;%24+cat+profile.yml;education%3A+B.Tech+CSE+%40+SRM+IST+%C2%B7+CGPA+8.9%2F10+%C2%B7+2023-2027;focus%3A+multimodal+AI+%C2%B7+federated+learning+%C2%B7+causal+inference+%C2%B7+multi-agent+LLMs;ships_with%3A+PyTorch+%C2%B7+ONNX+Runtime+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+GitHub+Actions;exploring%3A+LLM+serving+%C2%B7+production+RAG+%C2%B7+distributed+training;status%3A+open+to+AI%2FML+engineering%2C+MLOps+and+applied+research+roles;%24+_" width="100%" alt="Terminal: Sachin Kuppuswamy, AI/ML Engineer and Software Developer. B.Tech CSE at SRM IST, CGPA 8.9/10. Focus: multimodal AI, federated learning, causal inference, multi-agent LLMs."/>
+
+</div>
 
 I build AI systems that hold up outside the notebook, across **multimodal healthcare AI**, **privacy-preserving federated learning**, **causal inference** and **multi-agent LLM tooling**. I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deployable** with FastAPI, Docker and CI/CD.
 
 > [!IMPORTANT]
 > **Open to AI/ML engineering, MLOps and applied research roles.** [Let's talk ↗](mailto:sachinrameshvijayarani@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:8B5CF6,100:05070D" width="100%" alt=""/>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
 
 ## ◆ Experience
 
@@ -71,7 +61,7 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:00D4FF,100:05070D" width="100%" alt=""/>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
 
 ## ◆ Community & Impact
 
@@ -84,9 +74,15 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:8B5CF6,100:05070D" width="100%" alt=""/>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
 
 ## ◆ Technical Skills
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=1400&color=00D4FF&center=true&vCenter=true&width=840&height=36&lines=%3E+Languages%3A+Python+%C2%B7+Java;%3E+Deep+learning%3A+PyTorch+%C2%B7+TensorFlow+%C2%B7+Transformers+%C2%B7+ONNX;%3E+GenAI%3A+LangChain+%C2%B7+RAG+%C2%B7+FAISS+%C2%B7+Hugging+Face+%C2%B7+Ollama;%3E+MLOps%3A+Docker+%C2%B7+AWS+%C2%B7+GitHub+Actions+%C2%B7+MLflow" alt="Skills overview"/>
+
+</div>
 
 <table>
 <tr>
@@ -130,9 +126,15 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:00D4FF,100:05070D" width="100%" alt=""/>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
 
 ## ◆ Featured Projects
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=1400&color=A78BFA&center=true&vCenter=true&width=840&height=36&lines=%3E+4+AI+systems%2C+built+end+to+end;%3E+healthcare+%C2%B7+privacy+%C2%B7+climate+%C2%B7+agents;%3E+click+View+Repo+to+explore+the+code" alt="Featured projects intro"/>
+
+</div>
 
 <div align="center">
 
@@ -177,13 +179,13 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:8B5CF6,100:05070D" width="100%" alt=""/>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
 
 ## ◆ 3D Contribution Skyline
 
 <div align="center">
 
-<sub>Every tower is one day of my real GitHub contributions, rendered live from my profile each time this page loads.</sub>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=1400&color=00D4FF&center=true&vCenter=true&width=840&height=36&lines=%3E+rendering+52+weeks+of+real+commits+as+a+3D+city...;%3E+every+tower+is+one+day+of+contributions;%3E+rebuilt+live+on+every+page+load" alt="Every tower is one day of my real GitHub contributions, rendered live on each page load."/>
 
 <br/><br/>
 
@@ -197,9 +199,15 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:00D4FF,100:05070D" width="100%" alt=""/>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
 
 ## ◆ GitHub Analytics
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=1400&color=00D4FF&center=true&vCenter=true&width=840&height=36&lines=%3E+fetching+live+stats+from+the+GitHub+API...;%3E+commits+%C2%B7+pull+requests+%C2%B7+languages+%C2%B7+streaks" alt="Live GitHub analytics"/>
+
+</div>
 
 <div align="center">
 
@@ -210,9 +218,15 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=0:05070D,50:8B5CF6,100:05070D" width="100%" alt=""/>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
 
 ## ◆ Connect With Me
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=1400&color=A78BFA&center=true&vCenter=true&width=840&height=36&lines=%3E+open+to+AI%2FML+engineering%2C+MLOps+and+research+roles;%3E+let%27s+build+something+intelligent+together" alt="Open to roles. Let's build something together."/>
+
+</div>
 
 <div align="center">
 
