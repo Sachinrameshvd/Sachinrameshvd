@@ -1,4 +1,4 @@
-<!-- Sachin Kuppuswamy · @Sachinrameshvd · profile README; needs banner.svg and the card-*.svg and btn-*.svg files next to it -->
+<!-- Sachin Kuppuswamy · @Sachinrameshvd · profile README; needs banner.svg, experience.svg and the card-*.svg and btn-*.svg files next to it -->
 
 <div align="center">
 
@@ -167,7 +167,15 @@ I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deplo
 
 ## 💼 Experience
 
-### AI Engineer Intern · 3rd Ain Smart Infotech
+<div align="center">
+
+<img width="100%" src="./experience.svg" alt="Experience timeline, shown as a night street with three buildings. 2024: Software Engineering Intern at Comet Granito. 2025: ML and Full-Stack Intern at Amcodr IT Solutions. 2026: AI Engineer Intern at 3rd Ain Smart Infotech."/>
+
+</div>
+
+<details>
+<summary><b>✦ AI Engineer Intern · 3rd Ain Smart Infotech</b></summary>
+<br/>
 
 `Mar 2026 – May 2026` · `Chennai, India`
 
@@ -176,7 +184,11 @@ I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deplo
 - Traced and resolved **3 inference latency bottlenecks**
 - Contributed to code reviews in Agile sprints
 
-### ML & Full-Stack Intern · Amcodr IT Solutions
+</details>
+
+<details>
+<summary><b>✦ ML & Full-Stack Intern · Amcodr IT Solutions</b></summary>
+<br/>
 
 `May 2025 – Jun 2025` · `Ahmedabad, India`
 
@@ -185,7 +197,11 @@ I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deplo
 - Containerized ML inference services with Docker and FastAPI
 - Cut inference latency by **~30%** with pooled Redis caching
 
-### Software Engineering Intern · Comet Granito
+</details>
+
+<details>
+<summary><b>✦ Software Engineering Intern · Comet Granito</b></summary>
+<br/>
 
 `Dec 2024 – Jan 2025` · `Morbi, India`
 
@@ -193,6 +209,8 @@ I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deplo
 - Automated Python ETL scripts, cutting manual reporting by **~60%**
 - Set up Git branching workflows for a 6-person team
 - Raised unit-test coverage above **90%**, reducing sprint regressions
+
+</details>
 
 ## 🏆 Achievements & Community
 
