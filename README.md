@@ -1,10 +1,10 @@
-<!-- Sachin Kuppuswamy · @Sachinrameshvd · profile README; needs the card-*.svg and btn-*.svg files next to it -->
+<!-- Sachin Kuppuswamy · @Sachinrameshvd · profile README; needs banner.svg and the card-*.svg and btn-*.svg files next to it -->
 
 <div align="center">
 
-<img align="top" width="100%" src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=17&duration=1200&pause=99999&color=B58BE0&background=1A1020&center=true&vCenter=true&repeat=false&width=840&height=62&lines=%3E+hello_world()" alt="hello_world()"/><img align="top" width="100%" src="https://readme-typing-svg.demolab.com/?font=Pixelify+Sans&weight=600&size=62&duration=1&pause=99999&color=E2C5FF&background=1A1020&center=true&vCenter=true&repeat=false&width=840&height=82&lines=SACHIN+KUPPUSWAMY" alt="Sachin Kuppuswamy"/><img align="top" width="100%" src="https://readme-typing-svg.demolab.com/?font=Pixelify+Sans&weight=500&size=23&duration=1&pause=99999&color=B58BE0&background=1A1020&center=true&vCenter=true&repeat=false&width=840&height=60&lines=AI%2FML+ENGINEER+%2F%2F+SOFTWARE+DEVELOPER" alt="AI/ML Engineer and Software Developer"/><img align="top" width="100%" src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=16&duration=2400&pause=1100&color=F0E6FF&background=1A1020&center=true&vCenter=true&width=840&height=60&lines=Multimodal+healthcare+AI;Privacy-preserving+federated+learning;Causal+inference;Multi-agent+LLM+systems" alt="Multimodal healthcare AI, federated learning, causal inference, multi-agent LLM systems"/><img align="top" width="100%" src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=36&duration=1&pause=99999&color=6B3FA0&background=1A1020&center=true&vCenter=true&repeat=false&width=840&height=62&lines=%E2%96%82%E2%96%83%E2%96%85%E2%96%85%E2%96%83%E2%96%87%E2%96%87%E2%96%82%E2%96%84%E2%96%84%E2%96%86%E2%96%83%E2%96%88%E2%96%85%E2%96%82%E2%96%84%E2%96%86%E2%96%83%E2%96%82%E2%96%85%E2%96%87%E2%96%84%E2%96%82%E2%96%83%E2%96%86%E2%96%88%E2%96%88%E2%96%83%E2%96%85%E2%96%87%E2%96%83%E2%96%84%E2%96%82%E2%96%86%E2%96%86%E2%96%83%E2%96%85%E2%96%84%E2%96%82" alt=""/>
+<img width="100%" src="./banner.svg" alt="Sachin Kuppuswamy, AI/ML Engineer and Software Developer."/>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/B.Tech_CSE-SRM_IST-8E5FC4?style=flat-square&labelColor=1F1428" alt="B.Tech CSE at SRM IST"/>
 <img src="https://img.shields.io/badge/Focus-AI%2FML_Engineering-A87BD8?style=flat-square&labelColor=1F1428" alt="Focus: AI/ML engineering"/>
