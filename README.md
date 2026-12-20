@@ -66,29 +66,41 @@ const sachin = {
 
 ## 🛠️ Tech Stack
 
-### Languages
+<div align="center">
+
+<img width="100%" src="./techstack.svg" alt="Tech stack shown as a night market with four stalls: Languages, Machine Learning and Deep Learning, Generative AI and LLMs, and Backend, MLOps and Cloud. Every skill is listed as text below."/>
+
+</div>
+
+<details>
+<summary><b>✦ Tech stack — Full list</b></summary>
+<br/>
+
+**Languages**
 
 <p><img src="https://skillicons.dev/icons?i=py,java&theme=dark" alt="Python, Java"/></p>
 
 `Python` · `Java`
 
-### Machine Learning & Deep Learning
+**Machine Learning & Deep Learning**
 
 <p><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV"/></p>
 
 `PyTorch` · `TensorFlow` · `Scikit-learn` · `OpenCV` · `XGBoost` · `Transformers` · `ONNX Runtime` · `CNNs` · `LSTMs` · `YOLOv8`
 
-### Generative AI & LLMs
+**Generative AI & LLMs**
 
 `LangChain` · `Hugging Face` · `RAG Pipelines` · `FAISS Vector Search` · `Ollama` · `Prompt Engineering`
 
-### Backend, MLOps & Cloud
+**Backend, MLOps & Cloud**
 
 <p><img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,sqlite,redis,docker,aws,githubactions,git&theme=dark" alt="FastAPI, Flask, MySQL, SQLite, Redis, Docker, AWS, GitHub Actions, Git"/></p>
 
 `FastAPI` · `Flask` · `MySQL` · `SQLite` · `Redis` · `Docker` · `AWS S3` · `AWS EC2` · `GitHub Actions` · `MLflow` · `Git`
 
 **Practices:** `Unit Testing` · `Code Review` · `Agile`
+
+</details>
 
 ## 📂 Featured Projects
 
