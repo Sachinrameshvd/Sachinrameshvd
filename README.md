@@ -19,7 +19,7 @@
 
 ---
 
-## ✦ About Me
+## About Me
 
 <div align="center">
 
@@ -32,7 +32,7 @@ I build AI systems that hold up outside the notebook, across **multimodal health
 I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deployable** with FastAPI, Docker and CI/CD.
 
 <details>
-<summary><b>✦ About me — As text</b></summary>
+<summary><b>About me — As text</b></summary>
 <br/>
 
 ```js
@@ -64,7 +64,7 @@ const sachin = {
 
 </details>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -73,7 +73,7 @@ const sachin = {
 </div>
 
 <details>
-<summary><b>✦ Tech stack — Full list</b></summary>
+<summary><b>Tech stack — Full list</b></summary>
 <br/>
 
 **Languages**
@@ -102,7 +102,7 @@ const sachin = {
 
 </details>
 
-## 📂 Featured Projects
+## Featured Projects
 
 <div align="center">
 
@@ -125,7 +125,7 @@ const sachin = {
 </div>
 
 <details>
-<summary><b>✦ OphthaRWE — Features & technical highlights</b></summary>
+<summary><b>OphthaRWE — Features & technical highlights</b></summary>
 <br/>
 
 - ViT retinal inference in **18.4 ms** with ONNX Runtime, **85% lower latency**
@@ -136,7 +136,7 @@ const sachin = {
 </details>
 
 <details>
-<summary><b>✦ FedCausalFreshNet — Features & technical highlights</b></summary>
+<summary><b>FedCausalFreshNet — Features & technical highlights</b></summary>
 <br/>
 
 - Federated learning across **5 fridge nodes** with PyTorch and Flower
@@ -148,7 +148,7 @@ const sachin = {
 </details>
 
 <details>
-<summary><b>✦ AIR-AWARE — Features & technical highlights</b></summary>
+<summary><b>AIR-AWARE — Features & technical highlights</b></summary>
 <br/>
 
 - Fuses NASA FIRMS satellite, OpenWeather, WAQI sensor and traffic data
@@ -160,7 +160,7 @@ const sachin = {
 </details>
 
 <details>
-<summary><b>✦ OctoFlow — Features & technical highlights</b></summary>
+<summary><b>OctoFlow — Features & technical highlights</b></summary>
 <br/>
 
 - 8 specialized AI arms plan, build, test and secure code in parallel
@@ -171,7 +171,7 @@ const sachin = {
 
 </details>
 
-## 💼 Experience
+## Experience
 
 <div align="center">
 
@@ -180,7 +180,7 @@ const sachin = {
 </div>
 
 <details>
-<summary><b>✦ AI Engineer Intern · 3rd Ain Smart Infotech</b></summary>
+<summary><b>AI Engineer Intern · 3rd Ain Smart Infotech</b></summary>
 <br/>
 
 `Mar 2026 – May 2026` · `Chennai, India`
@@ -193,7 +193,7 @@ const sachin = {
 </details>
 
 <details>
-<summary><b>✦ ML & Full-Stack Intern · Amcodr IT Solutions</b></summary>
+<summary><b>ML & Full-Stack Intern · Amcodr IT Solutions</b></summary>
 <br/>
 
 `May 2025 – Jun 2025` · `Ahmedabad, India`
@@ -206,7 +206,7 @@ const sachin = {
 </details>
 
 <details>
-<summary><b>✦ Software Engineering Intern · Comet Granito</b></summary>
+<summary><b>Software Engineering Intern · Comet Granito</b></summary>
 <br/>
 
 `Dec 2024 – Jan 2025` · `Morbi, India`
@@ -218,7 +218,7 @@ const sachin = {
 
 </details>
 
-## 🏆 Achievements & Community
+## Achievements & Community
 
 <div align="center">
 
@@ -229,7 +229,7 @@ const sachin = {
 </div>
 
 <details>
-<summary><b>✦ Achievements — Full details</b></summary>
+<summary><b>Achievements — Full details</b></summary>
 <br/>
 
 - **CS50's Introduction to AI with Python, Harvard:** 12 hands-on AI projects completed
@@ -238,7 +238,7 @@ const sachin = {
 
 </details>
 
-## 🔭 Currently Exploring
+## Currently Exploring
 
 <div align="center">
 
@@ -246,7 +246,7 @@ const sachin = {
 
 </div>
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
@@ -256,7 +256,7 @@ const sachin = {
 
 </div>
 
-## 🏙️ Contribution Skyline
+## Contribution Skyline
 
 <div align="center">
 
@@ -266,7 +266,7 @@ const sachin = {
 
 </div>
 
-## 📬 Connect With Me
+## Connect With Me
 
 <div align="center">
 
