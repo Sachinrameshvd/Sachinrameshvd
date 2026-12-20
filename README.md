@@ -1,248 +1,320 @@
-<!-- Sachin Kuppuswamy · @Sachinrameshvd — single-file profile README (no local assets needed) -->
+<!-- Sachin Kuppuswamy · @Sachinrameshvd · single-file profile README, no local assets needed -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=blur&height=300&section=header&color=0:00D4FF,100:8B5CF6&text=Sachin%20Kuppuswamy&fontSize=62&fontColor=E6EDF7&stroke=00D4FF&strokeWidth=1&fontAlignY=44&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Developer&descSize=20&descAlignY=64&animation=fadeIn" width="100%" alt="Sachin Kuppuswamy — AI/ML Engineer · Software Developer"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&duration=2600&pause=1000&color=00D4FF&center=true&vCenter=true&width=820&height=46&letterSpacing=1px&lines=%3E+Multimodal+healthcare+AI;%3E+Federated+learning+%C3%97+causal+AI;%3E+Multi-agent+LLM+systems;%3E+ONNX+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+CI%2FCD" alt="Multimodal healthcare AI · Federated learning × causal AI · Multi-agent LLM systems · ONNX, FastAPI, Docker, CI/CD"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/CGPA-8.9%2F10-00D4FF?style=for-the-badge&labelColor=0B1020" alt="CGPA 8.9/10"/>
-<img src="https://img.shields.io/badge/AI%2FML_Internships-3-2F7BFF?style=for-the-badge&labelColor=0B1020" alt="3 AI/ML internships"/>
-<img src="https://img.shields.io/badge/ViT_Inference-18.4_ms-8B5CF6?style=for-the-badge&labelColor=0B1020" alt="ViT inference 18.4 ms"/>
-<img src="https://img.shields.io/badge/Students_Reached-100%2B-A78BFA?style=for-the-badge&labelColor=0B1020" alt="100+ students reached"/>
-
-<br/><br/>
-
-<a href="https://portportfolio-five.vercel.app"><img src="https://img.shields.io/badge/%E2%86%97_Portfolio-00D4FF?style=for-the-badge&logo=vercel&logoColor=05070D" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/sachin-kuppuswamy-622aa0314/"><img src="https://img.shields.io/badge/in_LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="mailto:sachinrameshvijayarani@gmail.com"><img src="https://img.shields.io/badge/Email_Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="#-3d-contribution-skyline"><img src="https://img.shields.io/badge/3D_Skyline-1E3A8A?style=for-the-badge&logo=github&logoColor=white" alt="Jump to the 3D skyline"/></a>
-<img src="https://komarev.com/ghpvc/?username=Sachinrameshvd&style=for-the-badge&color=0B1020&label=PROFILE+VIEWS" alt="Profile views"/>
-
-</div>
-
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
-
-## ◆ About Me
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1300&pause=200&color=00D4FF&background=0B1020&multiline=true&repeat=false&width=840&height=194&lines=%24+whoami;Sachin+Kuppuswamy+%3A%3A+AI%2FML+Engineer+and+Software+Developer;%24+cat+profile.yml;education%3A+B.Tech+CSE+%40+SRM+IST+%C2%B7+CGPA+8.9%2F10+%C2%B7+2023-2027;focus%3A+multimodal+AI+%C2%B7+federated+learning+%C2%B7+causal+inference+%C2%B7+multi-agent+LLMs;ships_with%3A+PyTorch+%C2%B7+ONNX+Runtime+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+GitHub+Actions;exploring%3A+LLM+serving+%C2%B7+production+RAG+%C2%B7+distributed+training;status%3A+open+to+AI%2FML+engineering%2C+MLOps+and+applied+research+roles;%24+_" width="100%" alt="Terminal: Sachin Kuppuswamy, AI/ML Engineer and Software Developer. B.Tech CSE at SRM IST, CGPA 8.9/10. Focus: multimodal AI, federated learning, causal inference, multi-agent LLMs."/>
-
-</div>
-
-I build AI systems that hold up outside the notebook, across **multimodal healthcare AI**, **privacy-preserving federated learning**, **causal inference** and **multi-agent LLM tooling**. I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deployable** with FastAPI, Docker and CI/CD.
-
-> [!IMPORTANT]
-> **Open to AI/ML engineering, MLOps and applied research roles.** [Let's talk ↗](mailto:sachinrameshvijayarani@gmail.com)
-
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
-
-## ◆ Experience
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:0E3A5C,100:00D4FF&text=AI%20Engineer%20Intern%20%20%C2%B7%20%203rd%20Ain%20Smart%20Infotech&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=MAR%202026%20%E2%80%93%20MAY%202026%20%20%C2%B7%20%20CHENNAI%2C%20INDIA&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="AI Engineer Intern  ·  3rd Ain Smart Infotech · MAR 2026 – MAY 2026  ·  CHENNAI, INDIA"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=00D4FF&background=0B1020&multiline=true&repeat=false&width=840&height=114&lines=%24+.%2Fexperience+--company+3rd-ain+--role+ai-engineer-intern;%3E+Built+model-training+pipelines+and+REST+APIs+with+null%2Ftype%2Frange+validation;%3E+Eliminated+malformed-data+pipeline+crashes+in+QA;%3E+Traced+and+resolved+3+inference+latency+bottlenecks;%3E+Contributed+to+code+reviews+in+Agile+sprints" width="100%" alt="AI Engineer Intern  ·  3rd Ain Smart Infotech: Built model-training pipelines and REST APIs with null/type/range validation; Eliminated malformed-data pipeline crashes in QA; Traced and resolved 3 inference latency bottlenecks; Contributed to code reviews in Agile sprints"/>
+<img align="top" width="100%" src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=17&duration=1200&pause=99999&color=B58BE0&background=1A1020&center=true&vCenter=true&repeat=false&width=840&height=62&lines=%3E+hello_world()" alt="hello_world()"/><img align="top" width="100%" src="https://readme-typing-svg.demolab.com/?font=Pixelify+Sans&weight=600&size=62&duration=1&pause=99999&color=E2C5FF&background=1A1020&center=true&vCenter=true&repeat=false&width=840&height=82&lines=SACHIN+KUPPUSWAMY" alt="Sachin Kuppuswamy"/><img align="top" width="100%" src="https://readme-typing-svg.demolab.com/?font=Pixelify+Sans&weight=500&size=23&duration=1&pause=99999&color=B58BE0&background=1A1020&center=true&vCenter=true&repeat=false&width=840&height=60&lines=AI%2FML+ENGINEER+%2F%2F+SOFTWARE+DEVELOPER" alt="AI/ML Engineer and Software Developer"/><img align="top" width="100%" src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=16&duration=2400&pause=1100&color=F0E6FF&background=1A1020&center=true&vCenter=true&width=840&height=60&lines=Multimodal+healthcare+AI;Privacy-preserving+federated+learning;Causal+inference;Multi-agent+LLM+systems" alt="Multimodal healthcare AI, federated learning, causal inference, multi-agent LLM systems"/><img align="top" width="100%" src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=36&duration=1&pause=99999&color=6B3FA0&background=1A1020&center=true&vCenter=true&repeat=false&width=840&height=62&lines=%E2%96%82%E2%96%83%E2%96%85%E2%96%85%E2%96%83%E2%96%87%E2%96%87%E2%96%82%E2%96%84%E2%96%84%E2%96%86%E2%96%83%E2%96%88%E2%96%85%E2%96%82%E2%96%84%E2%96%86%E2%96%83%E2%96%82%E2%96%85%E2%96%87%E2%96%84%E2%96%82%E2%96%83%E2%96%86%E2%96%88%E2%96%88%E2%96%83%E2%96%85%E2%96%87%E2%96%83%E2%96%84%E2%96%82%E2%96%86%E2%96%86%E2%96%83%E2%96%85%E2%96%84%E2%96%82" alt=""/>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:1E3A8A,100:2F7BFF&text=ML%20and%20Full-Stack%20Intern%20%20%C2%B7%20%20Amcodr%20IT%20Solutions&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=MAY%202025%20%E2%80%93%20JUN%202025%20%20%C2%B7%20%20AHMEDABAD%2C%20INDIA&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="ML and Full-Stack Intern  ·  Amcodr IT Solutions · MAY 2025 – JUN 2025  ·  AHMEDABAD, INDIA"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=6EA8FF&background=0B1020&multiline=true&repeat=false&width=840&height=114&lines=%24+.%2Fexperience+--company+amcodr+--role+ml-fullstack-intern;%3E+Shipped+3+full-stack+Flask+web+apps+with+database+integration;%3E+Automated+pre-deployment+testing+with+GitHub+Actions+CI%2FCD;%3E+Containerized+ML+inference+services+with+Docker+and+FastAPI;%3E+Cut+inference+latency+by+~30%25+with+pooled+Redis+caching" width="100%" alt="ML & Full-Stack Intern  ·  Amcodr IT Solutions: Shipped 3 full-stack Flask web apps with database integration; Automated pre-deployment testing with GitHub Actions CI/CD; Containerized ML inference services with Docker and FastAPI; Cut inference latency by ~30% with pooled Redis caching"/>
+<img src="https://img.shields.io/badge/B.Tech_CSE-SRM_IST-8E5FC4?style=flat-square&labelColor=1F1428" alt="B.Tech CSE at SRM IST"/>
+<img src="https://img.shields.io/badge/Focus-AI%2FML_Engineering-A87BD8?style=flat-square&labelColor=1F1428" alt="Focus: AI/ML engineering"/>
+<img src="https://img.shields.io/badge/Status-Open_to_roles-8E5FC4?style=flat-square&labelColor=1F1428" alt="Status: open to roles"/>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:3B1F7A,100:8B5CF6&text=Software%20Engineering%20Intern%20%20%C2%B7%20%20Comet%20Granito&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=DEC%202024%20%E2%80%93%20JAN%202025%20%20%C2%B7%20%20MORBI%2C%20INDIA&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="Software Engineering Intern  ·  Comet Granito · DEC 2024 – JAN 2025  ·  MORBI, INDIA"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=A78BFA&background=0B1020&multiline=true&repeat=false&width=840&height=114&lines=%24+.%2Fexperience+--company+comet-granito+--role+swe-intern;%3E+Trained+XGBoost+and+Random+Forest+ensembles+at+84%25+CV+accuracy;%3E+Automated+Python+ETL+scripts%2C+cutting+manual+reporting+by+~60%25;%3E+Set+up+Git+branching+workflows+for+a+6-person+team;%3E+Raised+unit-test+coverage+above+90%25%2C+reducing+sprint+regressions" width="100%" alt="Software Engineering Intern  ·  Comet Granito: Trained XGBoost and Random Forest ensembles at 84% CV accuracy; Automated Python ETL scripts, cutting manual reporting by ~60%; Set up Git branching workflows for a 6-person team; Raised unit-test coverage above 90%, reducing sprint regressions"/>
-
-<br/>
-
-</div>
-
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
-
-## ◆ Community & Impact
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,50:1E3A8A,100:8B5CF6&text=100%2B%20students%20reached%20%20%C2%B7%20%2010%2B%20mentees%20%20%C2%B7%20%2012%20AI%20projects&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=LEADERSHIP%20%20%C2%B7%20%20MENTORSHIP%20%20%C2%B7%20%20CERTIFICATION&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="100+ students reached  ·  10+ mentees  ·  12 AI projects · LEADERSHIP  ·  MENTORSHIP  ·  CERTIFICATION"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=C9D4E5&background=0B1020&multiline=true&repeat=false&width=840&height=154&lines=%24+.%2Fimpact+--summary;%3E+LEADERSHIP+%3A%3A+Secretary%2C+CyberAnzen+Club;++%E2%94%94%E2%94%80+100%2B+students+reached+through+workshops%2C+hackathons+and+CTFs;%3E+MENTORSHIP+%3A%3A+Peer+Mentor;++%E2%94%94%E2%94%80+10%2B+juniors+guided+in+AI%2FML%2C+architecture+and+code+quality;%3E+CERTIFICATION+%3A%3A+CS50%27s+Introduction+to+AI+with+Python%2C+Harvard;++%E2%94%94%E2%94%80+12+hands-on+AI+projects+completed" width="100%" alt="Secretary, CyberAnzen Club: workshops, hackathons and CTFs for 100+ students. Peer Mentor: 10+ juniors guided. CS50's Introduction to AI with Python, Harvard: 12 projects."/>
-
-<sub><a href="https://certificates.cs50.io/b29250f8-dd2c-4a86-a207-9bc857c14971.pdf?size=letter">View CS50 certificate ↗</a></sub>
+<a href="https://portportfolio-five.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-8E5FC4?style=flat-square&labelColor=1F1428&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/sachin-kuppuswamy-622aa0314/"><img src="https://img.shields.io/badge/LinkedIn-Connect-8E5FC4?style=flat-square&labelColor=1F1428" alt="LinkedIn"/></a>
+<a href="https://github.com/Sachinrameshvd?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-8E5FC4?style=flat-square&labelColor=1F1428&logo=github&logoColor=white" alt="GitHub repositories"/></a>
+<a href="mailto:sachinrameshvijayarani@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-8E5FC4?style=flat-square&labelColor=1F1428&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
+---
 
-## ◆ Technical Skills
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=1400&color=00D4FF&center=true&vCenter=true&width=840&height=36&lines=%3E+Languages%3A+Python+%C2%B7+Java;%3E+Deep+learning%3A+PyTorch+%C2%B7+TensorFlow+%C2%B7+Transformers+%C2%B7+ONNX;%3E+GenAI%3A+LangChain+%C2%B7+RAG+%C2%B7+FAISS+%C2%B7+Hugging+Face+%C2%B7+Ollama;%3E+MLOps%3A+Docker+%C2%B7+AWS+%C2%B7+GitHub+Actions+%C2%B7+MLflow" alt="Skills overview"/>
-
-</div>
+## ✦ About Me
 
 <table>
 <tr>
-<td width="190"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=py,java&theme=dark" alt="Python, Java"/></td>
-</tr>
-<tr>
-<td><b>ML &amp; Deep Learning</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV"/><br/>
-<img src="https://img.shields.io/badge/XGBoost-0B1020?style=flat-square" alt="XGBoost"/>
-<img src="https://img.shields.io/badge/Transformers-0B1020?style=flat-square&logo=huggingface&logoColor=00D4FF" alt="Transformers"/>
-<img src="https://img.shields.io/badge/ONNX_Runtime-0B1020?style=flat-square&logo=onnx&logoColor=00D4FF" alt="ONNX Runtime"/>
-<img src="https://img.shields.io/badge/CNNs_·_LSTMs-0B1020?style=flat-square" alt="CNNs and LSTMs"/>
-<img src="https://img.shields.io/badge/YOLOv8-0B1020?style=flat-square" alt="YOLOv8"/>
+<td width="64%" valign="top">
+
+```js
+const sachin = {
+  role: "AI/ML Engineer & Software Developer",
+  education: "B.Tech CSE @ SRM IST, 2023-2027",
+
+  focus: [
+    "Multimodal AI",
+    "Federated Learning",
+    "Causal Inference",
+    "Multi-Agent LLMs"
+  ],
+
+  shipsWith: [
+    "PyTorch", "ONNX Runtime", "FastAPI",
+    "Docker", "GitHub Actions"
+  ],
+
+  openTo: ["AI/ML Engineering", "MLOps", "Applied Research"]
+};
+```
+
 </td>
-</tr>
-<tr>
-<td><b>Generative AI &amp; LLMs</b></td>
-<td>
-<img src="https://img.shields.io/badge/LangChain-0B1020?style=flat-square&logo=langchain&logoColor=A78BFA" alt="LangChain"/>
-<img src="https://img.shields.io/badge/Hugging_Face-0B1020?style=flat-square&logo=huggingface&logoColor=A78BFA" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/RAG_Pipelines-0B1020?style=flat-square" alt="RAG pipelines"/>
-<img src="https://img.shields.io/badge/FAISS_Vector_Search-0B1020?style=flat-square" alt="FAISS"/>
-<img src="https://img.shields.io/badge/Ollama-0B1020?style=flat-square&logo=ollama&logoColor=A78BFA" alt="Ollama"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-0B1020?style=flat-square" alt="Prompt engineering"/>
-</td>
-</tr>
-<tr>
-<td><b>Backend &amp; Data</b></td>
-<td><img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,sqlite,redis&theme=dark" alt="FastAPI, Flask, MySQL, SQLite, Redis"/></td>
-</tr>
-<tr>
-<td><b>MLOps &amp; Cloud</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=docker,aws,githubactions,git&theme=dark" alt="Docker, AWS, GitHub Actions, Git"/><br/>
-<img src="https://img.shields.io/badge/MLflow-0B1020?style=flat-square&logo=mlflow&logoColor=00D4FF" alt="MLflow"/>
-<img src="https://img.shields.io/badge/AWS_S3_·_EC2-0B1020?style=flat-square" alt="AWS S3 and EC2"/>
-<img src="https://img.shields.io/badge/Unit_Testing_·_Code_Review_·_Agile-0B1020?style=flat-square" alt="Unit testing, code review, Agile"/>
+<td width="36%" align="center" valign="middle">
+
+<img src="https://img.shields.io/badge/CGPA-8.9%2F10-8E5FC4?style=for-the-badge&labelColor=1F1428" alt="CGPA 8.9 out of 10"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/Internships-3-A87BD8?style=for-the-badge&labelColor=1F1428" alt="3 internships"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/ViT_Inference-18.4_ms-8E5FC4?style=for-the-badge&labelColor=1F1428" alt="ViT inference in 18.4 ms"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/Students_Reached-100%2B-A87BD8?style=for-the-badge&labelColor=1F1428" alt="100+ students reached"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/Juniors_Mentored-10%2B-8E5FC4?style=for-the-badge&labelColor=1F1428" alt="10+ juniors mentored"/>
+
 </td>
 </tr>
 </table>
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
+I build AI systems that hold up outside the notebook, across **multimodal healthcare AI**, **privacy-preserving federated learning**, **causal inference** and **multi-agent LLM tooling**.
 
-## ◆ Featured Projects
+I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deployable** with FastAPI, Docker and CI/CD.
 
-<div align="center">
+## 🛠️ Tech Stack
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=1400&color=A78BFA&center=true&vCenter=true&width=840&height=36&lines=%3E+4+AI+systems%2C+built+end+to+end;%3E+healthcare+%C2%B7+privacy+%C2%B7+climate+%C2%B7+agents;%3E+click+View+Repo+to+explore+the+code" alt="Featured projects intro"/>
+### Languages
 
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:0E3A5C,100:00D4FF&text=OphthaRWE%20%20%C2%B7%20%20Multimodal%20Ophthalmic%20AI&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=VISION%20TRANSFORMERS%20%2B%20PATIENT%20BIOMARKERS%20%20%C2%B7%20%20CLINICAL%20RISK%20PREDICTION&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="OphthaRWE  ·  Multimodal Ophthalmic AI · VISION TRANSFORMERS + PATIENT BIOMARKERS  ·  CLINICAL RISK PREDICTION"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=00D4FF&background=0B1020&multiline=true&repeat=false&width=840&height=114&lines=%24+.%2Frun+ophtharwe+--benchmark;%3E+ViT+retinal+inference+in+18.4+ms+with+ONNX+Runtime+%2885%25+lower+latency%29;%3E+Fuses+retinal+scans+with+patient+biomarkers+for+ophthalmic+risk+prediction;%3E+SHAP+heatmaps+let+clinicians+verify+every+prediction;%3E+FastAPI+%2B+Celery+%2B+Redis+backend+with+a+React%2FTypeScript+workstation" width="100%" alt="OphthaRWE  ·  Multimodal Ophthalmic AI: ViT retinal inference in 18.4 ms with ONNX Runtime (85% lower latency); Fuses retinal scans with patient biomarkers for ophthalmic risk prediction; SHAP heatmaps let clinicians verify every prediction; FastAPI + Celery + Redis backend with a React/TypeScript workstation"/>
-
-<img src="https://skillicons.dev/icons?i=pytorch,fastapi,redis,react,ts&theme=dark" height="36" alt="Tech stack"/>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/Sachinrameshvd/OphthaRWE-"><img src="https://img.shields.io/badge/View_Repo-0B1020?style=for-the-badge&logo=github&logoColor=00D4FF" alt="View Repo"/></a>
-<a href="https://showcase-pi-beryl.vercel.app"><img src="https://img.shields.io/badge/Live_Showcase-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Showcase"/></a>
-
+<img src="https://skillicons.dev/icons?i=py,java&theme=dark" alt="Python, Java"/>
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:1E3A8A,100:2F7BFF&text=FedCausalFreshNet%20%20%C2%B7%20%20Federated%20Causal%20AI&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=PRIVACY-PRESERVING%20FOOD-SPOILAGE%20DETECTION%20FOR%20SMART%20FRIDGES&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="FedCausalFreshNet  ·  Federated Causal AI · PRIVACY-PRESERVING FOOD-SPOILAGE DETECTION FOR SMART FRIDGES"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=6EA8FF&background=0B1020&multiline=true&repeat=false&width=840&height=134&lines=%24+.%2Frun+fcfn+--federated+--nodes+5;%3E+Federated+learning+across+5+fridge+nodes+with+PyTorch+and+Flower;%3E+Raw+camera+images+never+leave+the+device;%3E+DoWhy+causal+inference+isolates+humidity+and+airflow+effects;%3E+Optimal+shelf+placement+extends+produce+freshness+by+4.5+days;%3E+YOLO+produce+detection+with+OpenCV%2C+served+through+FastAPI" width="100%" alt="FedCausalFreshNet  ·  Federated Causal AI: Federated learning across 5 fridge nodes with PyTorch and Flower; Raw camera images never leave the device; DoWhy causal inference isolates humidity and airflow effects; Optimal shelf placement extends produce freshness by 4.5 days; YOLO produce detection with OpenCV, served through FastAPI"/>
+`Python` · `Java`
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv,fastapi,react,ts&theme=dark" height="36" alt="Tech stack"/>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/Sachinrameshvd/FedCausalFreshNet"><img src="https://img.shields.io/badge/View_Repo-0B1020?style=for-the-badge&logo=github&logoColor=00D4FF" alt="View Repo"/></a>
-<a href="https://fcfn-tctk.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-2F7BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
+### Machine Learning & Deep Learning
 
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV"/>
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,60:3B1F7A,100:8B5CF6&text=AIR-AWARE%20%20%C2%B7%20%20Neural%20Environmental%20Twin&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=CITY-LEVEL%20AIR-QUALITY%20FORECASTING%20AND%20CLEAN%20ROUTING%20FOR%20INDIA&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="AIR-AWARE  ·  Neural Environmental Twin · CITY-LEVEL AIR-QUALITY FORECASTING AND CLEAN ROUTING FOR INDIA"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=A78BFA&background=0B1020&multiline=true&repeat=false&width=840&height=134&lines=%24+.%2Frun+air-aware+--cities+all;%3E+Fuses+NASA+FIRMS+satellite%2C+OpenWeather%2C+WAQI+sensor+and+traffic+data;%3E+Per-city+XGBoost+engines+for+6+metros+plus+a+national+model+%28MAE+27.4-31.6%29;%3E+Lung+Shield+routing+steers+commuters+around+pollution+hotspots;%3E+SHAP-explained+forecasts+on+a+3D+volumetric+pollution+map;%3E+Health-impact+simulator+exports+a+personal+exposure+report+%28PDF%29" width="100%" alt="AIR-AWARE  ·  Neural Environmental Twin: Fuses NASA FIRMS satellite, OpenWeather, WAQI sensor and traffic data; Per-city XGBoost engines for 6 metros plus a national model (MAE 27.4-31.6); Lung Shield routing steers commuters around pollution hotspots; SHAP-explained forecasts on a 3D volumetric pollution map; Health-impact simulator exports a personal exposure report (PDF)"/>
+`PyTorch` · `TensorFlow` · `Scikit-learn` · `OpenCV` · `XGBoost` · `Transformers` · `ONNX Runtime` · `CNNs` · `LSTMs` · `YOLOv8`
 
-<img src="https://skillicons.dev/icons?i=py,sklearn,flask&theme=dark" height="36" alt="Tech stack"/>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/Sachinrameshvd/AIR-AWARE"><img src="https://img.shields.io/badge/View_Repo-0B1020?style=for-the-badge&logo=github&logoColor=00D4FF" alt="View Repo"/></a>
+### Generative AI & LLMs
 
+`LangChain` · `Hugging Face` · `RAG Pipelines` · `FAISS Vector Search` · `Ollama` · `Prompt Engineering`
+
+### Backend, MLOps & Cloud
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,sqlite,redis,docker,aws,githubactions,git&theme=dark" alt="FastAPI, Flask, MySQL, SQLite, Redis, Docker, AWS, GitHub Actions, Git"/>
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=86&section=header&color=0:0B1020,55:1E3A8A,100:8B5CF6&text=OctoFlow%20%20%C2%B7%20%20Multi-Agent%20Coding%20Swarm&fontSize=26&fontColor=E6EDF7&fontAlignY=40&desc=8%20PARALLEL%20AI%20ARMS%20THAT%20WRITE%2C%20TEST%20AND%20VERIFY%20CODE&descSize=14&descAlignY=72&animation=fadeIn" width="100%" alt="OctoFlow  ·  Multi-Agent Coding Swarm · 8 PARALLEL AI ARMS THAT WRITE, TEST AND VERIFY CODE"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1400&pause=250&color=C9D4E5&background=0B1020&multiline=true&repeat=false&width=840&height=134&lines=%24+octoflow+run+--arms+8;%3E+8+specialized+AI+arms+plan%2C+build%2C+test+and+secure+code+in+parallel;%3E+Local+reflexes+cut+API+token+cost+by+15-25%25+%2841%2C265+tokens+saved%29;%3E+Multi-API-key+failover+and+offline+mode+via+Ollama;%3E+Automatic+secret+redaction+and+one-command+Git+undo;%3E+Interactive+3D+neural+connectome+plus+an+MCP+server+for+IDEs" width="100%" alt="OctoFlow  ·  Multi-Agent Coding Swarm: 8 specialized AI arms plan, build, test and secure code in parallel; Local reflexes cut API token cost by 15-25% (41,265 tokens saved); Multi-API-key failover and offline mode via Ollama; Automatic secret redaction and one-command Git undo; Interactive 3D neural connectome plus an MCP server for IDEs"/>
+`FastAPI` · `Flask` · `MySQL` · `SQLite` · `Redis` · `Docker` · `AWS S3` · `AWS EC2` · `GitHub Actions` · `MLflow` · `Git`
 
-<img src="https://skillicons.dev/icons?i=py,ts,pytorch,fastapi&theme=dark" height="36" alt="Tech stack"/>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/Sachinrameshvd/octoflow"><img src="https://img.shields.io/badge/View_Repo-0B1020?style=for-the-badge&logo=github&logoColor=00D4FF" alt="View Repo"/></a>
-<a href="https://octoflow-connectome.vercel.app"><img src="https://img.shields.io/badge/3D_Connectome-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="3D Connectome"/></a>
+**Practices:** `Unit Testing` · `Code Review` · `Agile`
 
-<br/><br/>
+## 📂 Featured Projects
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:1A1020,55:3B2157,100:9B6DD6&text=HEALTHCARE&fontSize=78&fontColor=F3E8FF&fontAlignY=44&desc=PROJECT%20%2F%2001&descSize=26&descAlignY=72" alt="Project 01: OphthaRWE"/>
 
-## ◆ 3D Contribution Skyline
+### OphthaRWE
 
-<div align="center">
+**PYTORCH · MULTIMODAL OPHTHALMIC AI**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=1400&color=00D4FF&center=true&vCenter=true&width=840&height=36&lines=%3E+rendering+52+weeks+of+real+commits+as+a+3D+city...;%3E+every+tower+is+one+day+of+contributions;%3E+rebuilt+live+on+every+page+load" alt="Every tower is one day of my real GitHub contributions, rendered live on each page load."/>
+Fuses retinal scans with patient biomarkers to predict ophthalmic risk.
 
-<br/><br/>
+`ViT` `ONNX` `SHAP` `REACT`
 
-<a href="https://ssr-contributions-svg.vercel.app/">
-  <img src="https://ssr-contributions-svg.vercel.app/_/Sachinrameshvd?chart=3dbar&format=svg&weeks=52&gap=0.6&scale=2&light=12&gradient=true&animation=wave&dark=true&colors=121A2E,1E3A8A,2F7BFF,00D4FF,A78BFA" width="100%" alt="3D skyline of my GitHub contributions over the last 52 weeks"/>
-</a>
+<a href="https://showcase-pi-beryl.vercel.app"><img src="https://img.shields.io/badge/Live_showcase_%E2%86%97-8E5FC4?style=for-the-badge" alt="OphthaRWE live showcase"/></a>
 
+</td>
+<td width="50%" valign="top">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:9B6DD6,45:3B2157,100:1A1020&text=PRIVACY&fontSize=78&fontColor=F3E8FF&fontAlignY=44&desc=PROJECT%20%2F%2002&descSize=26&descAlignY=72" alt="Project 02: FedCausalFreshNet"/>
+
+### FedCausalFreshNet
+
+**PYTORCH · FEDERATED CAUSAL AI**
+
+Privacy-preserving food-spoilage detection for smart fridges.
+
+`FLOWER` `DOWHY` `YOLO` `OPENCV`
+
+<a href="https://github.com/Sachinrameshvd/FedCausalFreshNet"><img src="https://img.shields.io/badge/View_repository_%E2%86%97-8E5FC4?style=for-the-badge" alt="FedCausalFreshNet repository"/></a>
+<a href="https://fcfn-tctk.vercel.app"><img src="https://img.shields.io/badge/Demo_%E2%86%97-1F1428?style=for-the-badge" alt="FedCausalFreshNet live demo"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:1A1020,55:3B2157,100:9B6DD6&text=CLIMATE&fontSize=78&fontColor=F3E8FF&fontAlignY=44&desc=PROJECT%20%2F%2003&descSize=26&descAlignY=72" alt="Project 03: AIR-AWARE"/>
+
+### AIR-AWARE
+
+**PYTHON · NEURAL ENVIRONMENTAL TWIN**
+
+City-level air-quality forecasting and clean routing for India.
+
+`XGBOOST` `SHAP` `FLASK` `NASA FIRMS`
+
+</td>
+<td width="50%" valign="top">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:9B6DD6,45:3B2157,100:1A1020&text=AGENTS&fontSize=78&fontColor=F3E8FF&fontAlignY=44&desc=PROJECT%20%2F%2004&descSize=26&descAlignY=72" alt="Project 04: OctoFlow"/>
+
+### OctoFlow
+
+**PYTHON · MULTI-AGENT CODING SWARM**
+
+8 parallel AI arms that write, test and verify code.
+
+`FASTAPI` `OLLAMA` `MCP` `TYPESCRIPT`
+
+<a href="https://octoflow-connectome.vercel.app"><img src="https://img.shields.io/badge/3D_connectome_%E2%86%97-8E5FC4?style=for-the-badge" alt="OctoFlow 3D connectome"/></a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>✦ OphthaRWE — Features & technical highlights</b></summary>
 <br/>
 
-<a href="https://github.com/Sachinrameshvd"><img src="https://ghchart.rshah.org/2F7BFF/Sachinrameshvd" width="100%" alt="GitHub contribution calendar"/></a>
+- ViT retinal inference in **18.4 ms** with ONNX Runtime, **85% lower latency**
+- Fuses retinal scans with patient biomarkers for ophthalmic risk prediction
+- SHAP heatmaps let clinicians verify every prediction
+- FastAPI, Celery and Redis backend with a React/TypeScript workstation
 
-</div>
+</details>
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
-
-## ◆ GitHub Analytics
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=1400&color=00D4FF&center=true&vCenter=true&width=840&height=36&lines=%3E+fetching+live+stats+from+the+GitHub+API...;%3E+commits+%C2%B7+pull+requests+%C2%B7+languages+%C2%B7+streaks" alt="Live GitHub analytics"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Sachinrameshvd&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=12&bg_color=0B1020&title_color=00D4FF&icon_color=A78BFA&text_color=C9D4E5&ring_color=00D4FF" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachinrameshvd&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=0B1020&title_color=00D4FF&text_color=C9D4E5" height="165" alt="Most used languages"/>
-
-<img src="https://streak-stats.demolab.com?user=Sachinrameshvd&hide_border=true&border_radius=12&background=0B1020&stroke=1E2A44&ring=8B5CF6&fire=00D4FF&currStreakNum=E6EDF7&sideNums=E6EDF7&currStreakLabel=00D4FF&sideLabels=8B9BB4&dates=5E6E8A" width="100%" alt="Contribution streak"/>
-
-</div>
-
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=840&height=18&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81" width="100%" alt=""/></div>
-
-## ◆ Connect With Me
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=1400&color=A78BFA&center=true&vCenter=true&width=840&height=36&lines=%3E+open+to+AI%2FML+engineering%2C+MLOps+and+research+roles;%3E+let%27s+build+something+intelligent+together" alt="Open to roles. Let's build something together."/>
-
-</div>
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/sachin-kuppuswamy-622aa0314/"><img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn"/></a>&nbsp;&nbsp;
-<a href="https://github.com/Sachinrameshvd"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="44" alt="GitHub"/></a>&nbsp;&nbsp;
-<a href="https://portportfolio-five.vercel.app"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" height="44" alt="Portfolio"/></a>&nbsp;&nbsp;
-<a href="mailto:sachinrameshvijayarani@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="44" alt="Email"/></a>
-
-<br/><br/>
-
-**[LinkedIn](https://www.linkedin.com/in/sachin-kuppuswamy-622aa0314/)** · **[GitHub](https://github.com/Sachinrameshvd)** · **[Portfolio](https://portportfolio-five.vercel.app)** · **[sachinrameshvijayarani@gmail.com](mailto:sachinrameshvijayarani@gmail.com)**
-
+<details>
+<summary><b>✦ FedCausalFreshNet — Features & technical highlights</b></summary>
 <br/>
 
-<sub><code>&gt; building AI that ships · one commit, one tower at a time</code></sub>
+- Federated learning across **5 fridge nodes** with PyTorch and Flower
+- Raw camera images never leave the device
+- DoWhy causal inference isolates humidity and airflow effects
+- Optimal shelf placement extends produce freshness by **4.5 days**
+- YOLO produce detection with OpenCV, served through FastAPI
 
-<img src="https://capsule-render.vercel.app/api?type=blur&height=160&section=footer&color=0:8B5CF6,100:00D4FF&text=Thanks%20for%20visiting&fontSize=30&fontColor=C9D4E5&animation=fadeIn" width="100%" alt="Thanks for visiting"/>
+</details>
+
+<details>
+<summary><b>✦ AIR-AWARE — Features & technical highlights</b></summary>
+<br/>
+
+- Fuses NASA FIRMS satellite, OpenWeather, WAQI sensor and traffic data
+- Per-city XGBoost engines for **6 metros** plus a national model (**MAE 27.4–31.6**)
+- Lung Shield routing steers commuters around pollution hotspots
+- SHAP-explained forecasts on a 3D volumetric pollution map
+- Health-impact simulator exports a personal exposure report as a PDF
+
+</details>
+
+<details>
+<summary><b>✦ OctoFlow — Features & technical highlights</b></summary>
+<br/>
+
+- 8 specialized AI arms plan, build, test and secure code in parallel
+- Local reflexes cut API token cost by **15–25%** (41,265 tokens saved)
+- Multi-API-key failover and offline mode via Ollama
+- Automatic secret redaction and one-command Git undo
+- Interactive 3D neural connectome plus an MCP server for IDEs
+
+</details>
+
+## 💼 Experience
+
+### AI Engineer Intern · 3rd Ain Smart Infotech
+
+`Mar 2026 – May 2026` · `Chennai, India`
+
+- Built model-training pipelines and REST APIs with null, type and range validation
+- Eliminated malformed-data pipeline crashes in QA
+- Traced and resolved **3 inference latency bottlenecks**
+- Contributed to code reviews in Agile sprints
+
+### ML & Full-Stack Intern · Amcodr IT Solutions
+
+`May 2025 – Jun 2025` · `Ahmedabad, India`
+
+- Shipped **3 full-stack Flask web apps** with database integration
+- Automated pre-deployment testing with GitHub Actions CI/CD
+- Containerized ML inference services with Docker and FastAPI
+- Cut inference latency by **~30%** with pooled Redis caching
+
+### Software Engineering Intern · Comet Granito
+
+`Dec 2024 – Jan 2025` · `Morbi, India`
+
+- Trained XGBoost and Random Forest ensembles at **84% CV accuracy**
+- Automated Python ETL scripts, cutting manual reporting by **~60%**
+- Set up Git branching workflows for a 6-person team
+- Raised unit-test coverage above **90%**, reducing sprint regressions
+
+## 🏆 Achievements & Community
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
+### 🎓
+
+**CS50's Introduction to AI with Python**
+
+Harvard · 12 hands-on AI projects
+
+<a href="https://certificates.cs50.io/b29250f8-dd2c-4a86-a207-9bc857c14971.pdf?size=letter">View certificate ↗</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🛡️
+
+**Secretary, CyberAnzen Club**
+
+100+ students reached through workshops, hackathons and CTFs
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🤝
+
+**Peer Mentor**
+
+10+ juniors guided in AI/ML, architecture and code quality
+
+</td>
+</tr>
+</table>
+
+## 🔭 Currently Exploring
+
+`LLM Serving` · `Production RAG` · `Distributed Training`
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sachinrameshvd&theme=tokyonight" alt="GitHub contributions over the last year"/>
+<br/><br/>
+<img width="48.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sachinrameshvd&theme=tokyonight" alt="Top languages by repository"/>
+<img width="48.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Sachinrameshvd&theme=tokyonight&utcOffset=5.5" alt="Commits by hour of day"/>
+<br/><br/>
+<img width="48.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sachinrameshvd&theme=tokyonight" alt="GitHub stats"/>
+<img width="48.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sachinrameshvd&theme=tokyonight" alt="Top languages by commit"/>
+
+</div>
+
+## 🏙️ Contribution Skyline
+
+<div align="center">
+
+<a href="https://github.com/Sachinrameshvd"><img width="100%" src="https://ssr-contributions-svg.vercel.app/_/Sachinrameshvd?chart=3dbar&format=svg&weeks=52&gap=0.6&scale=2&light=12&gradient=true&animation=wave&dark=true&colors=1F1428,4A2D6B,7A4FB0,A371F7,E2C5FF" alt="3D skyline of GitHub contributions over the last 52 weeks"/></a>
+
+<sub>Every tower is one day of contributions.</sub>
+
+</div>
+
+## 📬 Connect With Me
+
+<div align="center">
+
+**Open to AI/ML engineering, MLOps and applied research roles.**
+
+<a href="https://portportfolio-five.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8E5FC4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/sachin-kuppuswamy-622aa0314/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://github.com/Sachinrameshvd"><img src="https://img.shields.io/badge/GitHub-1F1428?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:sachinrameshvijayarani@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<img src="https://komarev.com/ghpvc/?username=Sachinrameshvd&style=flat-square&color=8E5FC4&label=Profile+views" alt="Profile views"/>
 
 </div>
