@@ -1,4 +1,4 @@
-<!-- Sachin Kuppuswamy · @Sachinrameshvd · single-file profile README, no local assets needed -->
+<!-- Sachin Kuppuswamy · @Sachinrameshvd · profile README; needs the card-*.svg and btn-*.svg files next to it -->
 
 <div align="center">
 
@@ -98,71 +98,25 @@ I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deplo
 
 ## 📂 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:1A1020,55:3B2157,100:9B6DD6&text=HEALTHCARE&fontSize=78&fontColor=F3E8FF&fontAlignY=44&desc=PROJECT%20%2F%2001&descSize=26&descAlignY=72" alt="Project 01: OphthaRWE"/>
+<a href="https://showcase-pi-beryl.vercel.app"><img width="49%" src="./card-ophtharwe.svg" alt="OphthaRWE: multimodal ophthalmic AI"/></a>
+<a href="https://fcfn-tctk.vercel.app"><img width="49%" src="./card-fedcausalfreshnet.svg" alt="FedCausalFreshNet: federated causal AI for food-spoilage detection"/></a>
+<br/>
+<a href="https://github.com/Sachinrameshvd/OphthaRWE-"><img width="24%" src="./btn-repo.svg" alt="OphthaRWE repository"/></a>
+<a href="https://showcase-pi-beryl.vercel.app"><img width="24%" src="./btn-demo.svg" alt="OphthaRWE live demo"/></a>
+<a href="https://github.com/Sachinrameshvd/FedCausalFreshNet"><img width="24%" src="./btn-repo.svg" alt="FedCausalFreshNet repository"/></a>
+<a href="https://fcfn-tctk.vercel.app"><img width="24%" src="./btn-demo.svg" alt="FedCausalFreshNet live demo"/></a>
+<br/><br/>
+<a href="https://github.com/Sachinrameshvd/AIR-AWARE"><img width="49%" src="./card-air-aware.svg" alt="AIR-AWARE: air-quality forecasting and clean routing for India"/></a>
+<a href="https://octoflow-connectome.vercel.app"><img width="49%" src="./card-octoflow.svg" alt="OctoFlow: multi-agent coding swarm"/></a>
+<br/>
+<a href="https://github.com/Sachinrameshvd/AIR-AWARE"><img width="24%" src="./btn-repo.svg" alt="AIR-AWARE repository"/></a>
+<img width="24%" src="./btn-air-aware-stats.svg" alt="MAE 27.4 to 31.6"/>
+<a href="https://github.com/Sachinrameshvd/octoflow"><img width="24%" src="./btn-repo.svg" alt="OctoFlow repository"/></a>
+<a href="https://octoflow-connectome.vercel.app"><img width="24%" src="./btn-demo.svg" alt="OctoFlow live demo"/></a>
 
-### OphthaRWE
-
-**PYTORCH · MULTIMODAL OPHTHALMIC AI**
-
-Fuses retinal scans with patient biomarkers to predict ophthalmic risk.
-
-`ViT` `ONNX` `SHAP` `REACT`
-
-<a href="https://showcase-pi-beryl.vercel.app"><img src="https://img.shields.io/badge/Live_showcase_%E2%86%97-8E5FC4?style=for-the-badge" alt="OphthaRWE live showcase"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:9B6DD6,45:3B2157,100:1A1020&text=PRIVACY&fontSize=78&fontColor=F3E8FF&fontAlignY=44&desc=PROJECT%20%2F%2002&descSize=26&descAlignY=72" alt="Project 02: FedCausalFreshNet"/>
-
-### FedCausalFreshNet
-
-**PYTORCH · FEDERATED CAUSAL AI**
-
-Privacy-preserving food-spoilage detection for smart fridges.
-
-`FLOWER` `DOWHY` `YOLO` `OPENCV`
-
-<a href="https://github.com/Sachinrameshvd/FedCausalFreshNet"><img src="https://img.shields.io/badge/View_repository_%E2%86%97-8E5FC4?style=for-the-badge" alt="FedCausalFreshNet repository"/></a>
-<a href="https://fcfn-tctk.vercel.app"><img src="https://img.shields.io/badge/Demo_%E2%86%97-1F1428?style=for-the-badge" alt="FedCausalFreshNet live demo"/></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:1A1020,55:3B2157,100:9B6DD6&text=CLIMATE&fontSize=78&fontColor=F3E8FF&fontAlignY=44&desc=PROJECT%20%2F%2003&descSize=26&descAlignY=72" alt="Project 03: AIR-AWARE"/>
-
-### AIR-AWARE
-
-**PYTHON · NEURAL ENVIRONMENTAL TWIN**
-
-City-level air-quality forecasting and clean routing for India.
-
-`XGBOOST` `SHAP` `FLASK` `NASA FIRMS`
-
-</td>
-<td width="50%" valign="top">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:9B6DD6,45:3B2157,100:1A1020&text=AGENTS&fontSize=78&fontColor=F3E8FF&fontAlignY=44&desc=PROJECT%20%2F%2004&descSize=26&descAlignY=72" alt="Project 04: OctoFlow"/>
-
-### OctoFlow
-
-**PYTHON · MULTI-AGENT CODING SWARM**
-
-8 parallel AI arms that write, test and verify code.
-
-`FASTAPI` `OLLAMA` `MCP` `TYPESCRIPT`
-
-<a href="https://octoflow-connectome.vercel.app"><img src="https://img.shields.io/badge/3D_connectome_%E2%86%97-8E5FC4?style=for-the-badge" alt="OctoFlow 3D connectome"/></a>
-
-</td>
-</tr>
-</table>
+</div>
 
 <details>
 <summary><b>✦ OphthaRWE — Features & technical highlights</b></summary>
