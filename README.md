@@ -246,17 +246,13 @@ const sachin = {
 
 </div>
 
-## 📊 GitHub Analytics
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sachinrameshvd&theme=tokyonight" alt="GitHub contributions over the last year"/>
-<br/><br/>
-<img width="48.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sachinrameshvd&theme=tokyonight" alt="Top languages by repository"/>
-<img width="48.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Sachinrameshvd&theme=tokyonight&utcOffset=5.5" alt="Commits by hour of day"/>
-<br/><br/>
-<img width="48.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sachinrameshvd&theme=tokyonight" alt="GitHub stats"/>
-<img width="48.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sachinrameshvd&theme=tokyonight" alt="Top languages by commit"/>
+<img width="100%" src="./night-train.svg" alt="My last 12 months on GitHub as a night train. Each carriage is one month, and more crates mean more contributions. Boards above show total contributions, longest streak and top language."/>
+
+<sub>One carriage per month. More crates, more contributions. Gold marks the busiest month.</sub>
 
 </div>
 
