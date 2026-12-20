@@ -1,4 +1,4 @@
-<!-- Sachin Kuppuswamy · @Sachinrameshvd · profile README; needs banner.svg, experience.svg and the card-*.svg and btn-*.svg files next to it -->
+<!-- Sachin Kuppuswamy · @Sachinrameshvd · profile README; needs all the .svg files from the zip next to it -->
 
 <div align="center">
 
@@ -214,43 +214,31 @@ I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deplo
 
 ## 🏆 Achievements & Community
 
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
+<div align="center">
 
-### 🎓
+<a href="https://certificates.cs50.io/b29250f8-dd2c-4a86-a207-9bc857c14971.pdf?size=letter"><img width="100%" src="./achievements.svg" alt="A campus at night with three spots. A library for CS50's Introduction to AI with Python, 12 projects. A hackathon hall for CyberAnzen Club, 100+ students reached. A campfire for peer mentoring, 10+ juniors guided."/></a>
+<br/><br/>
+<a href="https://certificates.cs50.io/b29250f8-dd2c-4a86-a207-9bc857c14971.pdf?size=letter"><img width="30%" src="./btn-certificate.svg" alt="View the CS50 AI certificate"/></a>
 
-**CS50's Introduction to AI with Python**
+</div>
 
-Harvard · 12 hands-on AI projects
+<details>
+<summary><b>✦ Achievements — Full details</b></summary>
+<br/>
 
-<a href="https://certificates.cs50.io/b29250f8-dd2c-4a86-a207-9bc857c14971.pdf?size=letter">View certificate ↗</a>
+- **CS50's Introduction to AI with Python, Harvard:** 12 hands-on AI projects completed
+- **Secretary, CyberAnzen Club:** 100+ students reached through workshops, hackathons and CTFs
+- **Peer Mentor:** 10+ juniors guided in AI/ML, architecture and code quality
 
-</td>
-<td width="33%" align="center" valign="top">
-
-### 🛡️
-
-**Secretary, CyberAnzen Club**
-
-100+ students reached through workshops, hackathons and CTFs
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### 🤝
-
-**Peer Mentor**
-
-10+ juniors guided in AI/ML, architecture and code quality
-
-</td>
-</tr>
-</table>
+</details>
 
 ## 🔭 Currently Exploring
 
-`LLM Serving` · `Production RAG` · `Distributed Training`
+<div align="center">
+
+<img width="100%" src="./exploring.svg" alt="A rocket flying between three planets: LLM Serving, Production RAG and Distributed Training."/>
+
+</div>
 
 ## 📊 GitHub Analytics
 
