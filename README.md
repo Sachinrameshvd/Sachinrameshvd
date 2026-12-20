@@ -21,9 +21,19 @@
 
 ## ✦ About Me
 
-<table>
-<tr>
-<td width="64%" valign="top">
+<div align="center">
+
+<img width="100%" src="./about.svg" alt="Sachin at his desk at night, typing his profile. AI/ML Engineer and Software Developer, B.Tech CSE at SRM IST, 2023 to 2027. CGPA 8.9 out of 10, 3 internships, 18.4 ms ViT inference, 100+ students reached, 10+ juniors mentored."/>
+
+</div>
+
+I build AI systems that hold up outside the notebook, across **multimodal healthcare AI**, **privacy-preserving federated learning**, **causal inference** and **multi-agent LLM tooling**.
+
+I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deployable** with FastAPI, Docker and CI/CD.
+
+<details>
+<summary><b>✦ About me — As text</b></summary>
+<br/>
 
 ```js
 const sachin = {
@@ -46,40 +56,25 @@ const sachin = {
 };
 ```
 
-</td>
-<td width="36%" align="center" valign="middle">
+- **CGPA:** 8.9/10
+- **Internships:** 3
+- **ViT inference:** 18.4 ms
+- **Students reached:** 100+
+- **Juniors mentored:** 10+
 
-<img src="https://img.shields.io/badge/CGPA-8.9%2F10-8E5FC4?style=for-the-badge&labelColor=1F1428" alt="CGPA 8.9 out of 10"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Internships-3-A87BD8?style=for-the-badge&labelColor=1F1428" alt="3 internships"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/ViT_Inference-18.4_ms-8E5FC4?style=for-the-badge&labelColor=1F1428" alt="ViT inference in 18.4 ms"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Students_Reached-100%2B-A87BD8?style=for-the-badge&labelColor=1F1428" alt="100+ students reached"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Juniors_Mentored-10%2B-8E5FC4?style=for-the-badge&labelColor=1F1428" alt="10+ juniors mentored"/>
-
-</td>
-</tr>
-</table>
-
-I build AI systems that hold up outside the notebook, across **multimodal healthcare AI**, **privacy-preserving federated learning**, **causal inference** and **multi-agent LLM tooling**.
-
-I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deployable** with FastAPI, Docker and CI/CD.
+</details>
 
 ## 🛠️ Tech Stack
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=py,java&theme=dark" alt="Python, Java"/>
-<br/><br/>
+<p><img src="https://skillicons.dev/icons?i=py,java&theme=dark" alt="Python, Java"/></p>
 
 `Python` · `Java`
 
 ### Machine Learning & Deep Learning
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV"/>
-<br/><br/>
+<p><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV"/></p>
 
 `PyTorch` · `TensorFlow` · `Scikit-learn` · `OpenCV` · `XGBoost` · `Transformers` · `ONNX Runtime` · `CNNs` · `LSTMs` · `YOLOv8`
 
@@ -89,8 +84,7 @@ I make models **fast** with ONNX Runtime, **explainable** with SHAP, and **deplo
 
 ### Backend, MLOps & Cloud
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,sqlite,redis,docker,aws,githubactions,git&theme=dark" alt="FastAPI, Flask, MySQL, SQLite, Redis, Docker, AWS, GitHub Actions, Git"/>
-<br/><br/>
+<p><img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,sqlite,redis,docker,aws,githubactions,git&theme=dark" alt="FastAPI, Flask, MySQL, SQLite, Redis, Docker, AWS, GitHub Actions, Git"/></p>
 
 `FastAPI` · `Flask` · `MySQL` · `SQLite` · `Redis` · `Docker` · `AWS S3` · `AWS EC2` · `GitHub Actions` · `MLflow` · `Git`
 
